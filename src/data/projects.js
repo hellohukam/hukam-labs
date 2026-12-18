@@ -525,7 +525,7 @@ export const PROJECTS = [
     id: "yt-audio-extractor-gui",
     slug: "yt-audio-extractor-gui",
     name: "Hukam YT MP3 Downloader Pro",
-    tagline: "Resilient Windows desktop MP3 downloader with multi-client fallback, bulk .txt import, and custom cookies.",
+    tagline: "Ultra-fast Rust + Tauri v2 Windows MP3 downloader with 1-click yt-dlp auto-updater, multi-client fallback, and custom cookies.",
     category: "creative",
     categoryLabel: "Creative Utilities",
     status: "Active",
@@ -533,7 +533,7 @@ export const PROJECTS = [
     version: "v2.0.0",
     featured: true,
     cardType: "technical",
-    badge: "Windows Desktop App",
+    badge: "Rust + Tauri v2",
     accentColor: "#10b981",
     license: "MIT",
     githubUrl: "https://github.com/hellohukam/yt-audio-extractor-gui",
@@ -542,19 +542,19 @@ export const PROJECTS = [
     setupUrl: "https://github.com/hellohukam/yt-audio-extractor-gui/releases/download/v2.0.0/HukamYTMP3Downloader-Setup-v2.0.0.exe",
     projectRoute: "/projects/yt-audio-extractor-gui/",
     markdownUrl: "/projects/yt-audio-extractor-gui.md",
-    problem: "Online YouTube-to-MP3 converters are full of ads and low bitrates, while basic yt-dlp wrappers break on web client errors, locked browser cookies, or missing FFmpeg.",
-    solution: "Standalone Windows desktop app powered by yt-dlp with automatic PC/Web → Android VR/TV → iOS/Safari → Android/MWeb fallback, built-in custom cookies editor, bulk .txt link import, and zero-setup FFmpeg.",
-    description: "Resilient Windows x64 desktop application for downloading single or bulk YouTube links as high-bitrate MP3 files (up to 320 kbps) with ID3 metadata and cover art, automatic multi-client fallback, custom cookies support, and flexible pre- or post-download save workflows.",
+    problem: "Online YouTube-to-MP3 converters are full of ads and low bitrates, while bloated Python wrappers break on web client errors, locked browser cookies, or outdated yt-dlp versions.",
+    solution: "Lightweight native Rust + Tauri v2 desktop app (~3 MB NSIS Setup / ~10 MB Portable EXE) with 1-click yt-dlp -U auto-updates, automatic PC/Web → Android VR/TV → iOS/Safari → Android/MWeb fallback, custom cookies editor, bulk .txt import, and zero-setup FFmpeg.",
+    description: "Ultra-fast Rust + Tauri v2 Windows x64 desktop application for downloading single or bulk YouTube links as high-bitrate MP3 files (up to 320 kbps) with 1-click yt-dlp auto-updating, automatic multi-client fallback, custom cookies manager, and flexible pre- or post-download save workflows.",
     highlights: [
+      "Native Rust + Tauri v2 binary: ~3 MB Windows NSIS Setup Installer and ~10.4 MB Portable .exe",
+      "1-Click yt-dlp Auto-Updater (yt-dlp -U) + automatic %LOCALAPPDATA% bootstrap for yt-dlp.exe & ffmpeg.exe",
       "Automatic multi-client fallback: PC/Web → Android VR/TV → iOS/Safari → Android/MWeb → TV/Embedded",
       "Bulk YouTube URLs via multi-line editor or .txt import/export with automatic deduplication",
-      "Dedicated Custom Cookies panel: paste raw Netscape cookies, load cookies.txt, or use browser cookies",
-      "Flexible save workflow: ask save folder before starting, or download first and Save All MP3s / ZIP after completion",
-      "Zero-setup FFmpeg auto-discovery and portable download on first run",
-      "Available as a Portable .exe (~33 MB) or Windows Setup Installer (~43 MB)"
+      "Dedicated Custom Cookies panel: paste raw Netscape cookies, load cookies.txt, or use browser cookies with lock recovery",
+      "Flexible save workflow: ask save folder before starting, or download first and Save All MP3s / ZIP after completion"
     ],
-    tech: ["Python", "yt-dlp", "CustomTkinter", "FFmpeg", "PyInstaller"],
-    installGuide: "Download HukamYTMP3Downloader.exe (portable) or HukamYTMP3Downloader-Setup-v2.0.0.exe (Windows installer) directly from Hukam Labs or GitHub Releases.",
+    tech: ["Rust", "Tauri v2", "TypeScript", "yt-dlp", "FFmpeg"],
+    installGuide: "Download HukamYTMP3Downloader-Setup-v2.0.0.exe (~3 MB Windows Setup) or HukamYTMP3Downloader.exe (~10.4 MB Portable) directly from Hukam Labs.",
     logoSvg: `<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2"><path d="M9 18V5l12-2v13"></path><circle cx="6" cy="18" r="3"></circle><circle cx="18" cy="16" r="3"></circle></svg>`
   }
 ];
