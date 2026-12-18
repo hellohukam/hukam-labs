@@ -5,3 +5,6 @@ Thumbs.db
 *.log
 .vite/
 *.zip
+
+.taste-skill/
+shots/

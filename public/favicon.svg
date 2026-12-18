@@ -1,9 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
-  <rect width="128" height="128" rx="32" fill="#111318"/>
-  <rect x="2" y="2" width="124" height="124" rx="30" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="2"/>
-  <!-- Bespoke Geometric "H" Lab Mark with Emerald Signal Node -->
-  <rect x="30" y="30" width="16" height="68" rx="8" fill="#FFFFFF"/>
-  <rect x="82" y="30" width="16" height="68" rx="8" fill="#FFFFFF"/>
-  <rect x="46" y="56" width="36" height="16" rx="8" fill="#10B981"/>
-  <circle cx="64" cy="36" r="7" fill="#34D399"/>
+  <rect width="128" height="128" rx="30" fill="#26251e"/>
+  <rect x="30" y="30" width="16" height="68" rx="8" fill="#dfdedb"/>
+  <rect x="82" y="30" width="16" height="68" rx="8" fill="#dfdedb"/>
+  <rect x="46" y="56" width="36" height="16" rx="8" fill="#2456d6"/>
+  <circle cx="64" cy="36" r="7" fill="#6092ff"/>
 </svg>

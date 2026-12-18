@@ -1,27 +1,20 @@
-import { PROJECTS as projects } from "./data/projects.js";
+import { PROJECTS } from "./data/projects.js";
 
+const sectionEl = document.getElementById("projects");
 const gridEl = document.getElementById("projects-grid");
 const countEl = document.getElementById("projects-count");
+const pageInfoEl = document.getElementById("projects-page-info");
+const pagerEl = document.getElementById("projects-pager");
+const btnP1 = document.getElementById("pager-p1");
+const btnP2 = document.getElementById("pager-p2");
+const btnAll = document.getElementById("pager-all");
 const searchEl = document.getElementById("project-search");
-const filterBtns = document.querySelectorAll("#filter-pills .filter-pill");
-const menuBtn = document.getElementById("menu-btn");
-const mainNav = document.getElementById("main-nav");
+const filterBtns = document.querySelectorAll("#filter-pills .idx-tab");
 
+const PAGE_SIZE = 8;
 let activeFilter = "all";
 let searchQuery = "";
-
-if (menuBtn && mainNav) {
-  menuBtn.addEventListener("click", () => {
-    const open = mainNav.classList.toggle("open");
-    menuBtn.setAttribute("aria-expanded", String(open));
-  });
-  mainNav.querySelectorAll("a").forEach((a) => {
-    a.addEventListener("click", () => {
-      mainNav.classList.remove("open");
-      menuBtn.setAttribute("aria-expanded", "false");
-    });
-  });
-}
+let viewMode = "p1"; // "p1" | "p2" | "all"
 
 function escapeHtml(str) {
   return String(str || "")
@@ -31,11 +24,46 @@ function escapeHtml(str) {
     .replace(/"/g, "&quot;");
 }
 
+function shortTagline(text) {
+  const clean = String(text || "").trim();
+  return clean.length > 68 ? clean.slice(0, 65).trimEnd() + "..." : clean;
+}
+
+function renderCard(p) {
+  const primary = p.websiteUrl
+    ? `<a href="${p.websiteUrl}" target="_blank" rel="noopener noreferrer">Website ↗</a>`
+    : p.releaseUrl && p.releaseUrl.endsWith(".exe")
+    ? `<a href="${p.releaseUrl}" download>Download .exe</a>`
+    : `<a href="${p.projectRoute}">Details</a>`;
+
+  return `
+    <article class="repo-item">
+      <div class="repo-item__ico" aria-hidden="true">${p.logoSvg || ""}</div>
+      <div class="repo-item__name">${escapeHtml(p.name)}</div>
+      <div class="repo-item__tag">${escapeHtml(shortTagline(p.tagline))}</div>
+      <div class="repo-item__links">
+        ${primary}
+        <a class="sec" href="${p.githubUrl}" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </article>
+  `;
+}
+
+function syncPagerButtons(total) {
+  const needsPager = total > PAGE_SIZE;
+  if (pagerEl) pagerEl.hidden = !needsPager;
+  if (sectionEl) sectionEl.classList.toggle("is-expanded", viewMode === "all" && needsPager);
+
+  if (btnP1) btnP1.classList.toggle("is-on", viewMode === "p1");
+  if (btnP2) btnP2.classList.toggle("is-on", viewMode === "p2");
+  if (btnAll) btnAll.classList.toggle("is-on", viewMode === "all");
+}
+
 function renderProjects() {
   if (!gridEl) return;
   const q = searchQuery.trim().toLowerCase();
 
-  const list = projects.filter((p) => {
+  const list = PROJECTS.filter((p) => {
     const matchCat = activeFilter === "all" || p.category === activeFilter;
     if (!matchCat) return false;
     if (!q) return true;
@@ -45,66 +73,46 @@ function renderProjects() {
     return hay.includes(q);
   });
 
-  if (countEl) {
-    countEl.textContent = `Showing ${list.length} of ${projects.length} tools`;
-  }
-
   if (list.length === 0) {
-    gridEl.innerHTML = `<div class="empty-msg">No tools matched "${escapeHtml(searchQuery)}". Try clearing the filter.</div>`;
+    gridEl.innerHTML = `<p>No tools matched "${escapeHtml(searchQuery)}".</p>`;
+    if (countEl) countEl.textContent = `0 of ${PROJECTS.length} tools`;
+    syncPagerButtons(0);
     return;
   }
 
-  gridEl.innerHTML = list
-    .map((p) => {
-      const tags = (p.tech || [])
-        .slice(0, 3)
-        .map((t) => `<span class="p-tag">${escapeHtml(t)}</span>`)
-        .join("");
+  let visible = list;
+  let rangeLabel = `Showing ${list.length} of ${PROJECTS.length} tools`;
+  let pageLabel = `${list.length} matching open-source tools`;
 
-      let primaryBtn = `<a href="${p.projectRoute}" class="btn btn--secondary btn--xs">Details</a>`;
-      if (p.websiteUrl) {
-        primaryBtn = `<a href="${p.websiteUrl}" target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--xs">Website ↗</a>`;
-      } else if (p.releaseUrl && p.releaseUrl.endsWith(".exe")) {
-        primaryBtn = `<a href="${p.releaseUrl}" download class="btn btn--primary btn--xs">Download .exe</a>`;
-      }
+  if (list.length > PAGE_SIZE) {
+    if (viewMode === "p1") {
+      visible = list.slice(0, PAGE_SIZE);
+      rangeLabel = `Showing 1–${visible.length} of ${list.length} tools`;
+      pageLabel = `Page 1 of 2 · ${list.length} open-source tools`;
+    } else if (viewMode === "p2") {
+      visible = list.slice(PAGE_SIZE, PAGE_SIZE * 2);
+      rangeLabel = `Showing ${PAGE_SIZE + 1}–${PAGE_SIZE + visible.length} of ${list.length} tools`;
+      pageLabel = `Page 2 of 2 · ${list.length} open-source tools`;
+    } else {
+      visible = list;
+      rangeLabel = `Showing all ${list.length} tools`;
+      pageLabel = `Expanded · All ${list.length} open-source tools`;
+    }
+  }
 
-      const setupBtn = p.setupUrl
-        ? `<a href="${p.setupUrl}" download class="btn btn--secondary btn--xs">Setup</a>`
-        : "";
+  if (countEl) countEl.textContent = rangeLabel;
+  if (pageInfoEl) pageInfoEl.textContent = pageLabel;
+  syncPagerButtons(list.length);
 
-      return `
-        <article class="p-card">
-          <div class="p-card__head">
-            <div class="p-card__icon" aria-hidden="true">
-              ${p.logoSvg || ""}
-            </div>
-            <span class="chip">${escapeHtml(p.version || p.badge || p.categoryLabel)}</span>
-          </div>
-
-          <h3 class="p-card__title">
-            <a href="${p.websiteUrl || p.projectRoute}" ${p.websiteUrl ? 'target="_blank" rel="noopener noreferrer"' : ""}>${escapeHtml(p.name)}</a>
-          </h3>
-
-          <p class="p-card__tagline">${escapeHtml(p.tagline)}</p>
-
-          <div class="p-card__tags">${tags}</div>
-
-          <div class="p-card__actions">
-            ${primaryBtn}
-            ${setupBtn}
-            <a href="${p.githubUrl}" target="_blank" rel="noopener noreferrer" class="p-card__gh">GitHub ↗</a>
-          </div>
-        </article>
-      `;
-    })
-    .join("");
+  gridEl.innerHTML = visible.map(renderCard).join("");
 }
 
 filterBtns.forEach((btn) => {
   btn.addEventListener("click", () => {
-    filterBtns.forEach((b) => b.classList.remove("active"));
-    btn.classList.add("active");
+    filterBtns.forEach((b) => b.classList.remove("is-on"));
+    btn.classList.add("is-on");
     activeFilter = btn.dataset.filter || "all";
+    viewMode = "p1";
     renderProjects();
   });
 });
@@ -112,8 +120,13 @@ filterBtns.forEach((btn) => {
 if (searchEl) {
   searchEl.addEventListener("input", (e) => {
     searchQuery = e.target.value || "";
+    viewMode = "p1";
     renderProjects();
   });
 }
+
+if (btnP1) btnP1.addEventListener("click", () => { viewMode = "p1"; renderProjects(); });
+if (btnP2) btnP2.addEventListener("click", () => { viewMode = "p2"; renderProjects(); });
+if (btnAll) btnAll.addEventListener("click", () => { viewMode = "all"; renderProjects(); });
 
 renderProjects();
