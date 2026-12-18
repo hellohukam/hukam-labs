@@ -1,7 +1,7 @@
 <!doctype html>
 <!-- kind: software
-     deal: palette stone-blueprint (warm drafting-stone ground and blueprint cobalt accent fit an independent open-source software lab), type funnel, hero centred, nav nav-mega, footer footer-columns, close close-word, rhythm surface-pairs, buttons solid, mark initial, ground sky, moment pinned-chapters -->
-<html lang="en" data-type="software" data-radius="soft" data-ground="sky" data-buttons="solid" data-motion>
+     deal: palette cool-grey-cobalt (cool off-white drafting ground and electric cobalt accent fit an independent open-source Windows and browser engineering lab), type chivo, hero centred, nav nav-cards, footer footer-statement, close close-type, rhythm dark-band, buttons solid, mark stack, ground sage, moment marquee-row -->
+<html lang="en" data-type="software" data-radius="soft" data-ground="sage" data-buttons="solid" data-motion>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -21,7 +21,7 @@
 <link rel="icon" href="/favicon-16x16.png" type="image/png" sizes="16x16">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180">
 <link rel="manifest" href="/site.webmanifest">
-<meta name="theme-color" content="#dfdedb">
+<meta name="theme-color" content="#eef0f3">
 
 <!-- Open Graph & Twitter -->
 <meta property="og:type" content="website">
@@ -35,7 +35,7 @@
 <meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Hukam Labs: practical software, open by default">
+<meta property="og:image:alt" content="Hukam Labs: open desktop software built to run offline">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:url" content="https://labs.likehukam.com/">
 <meta name="twitter:title" content="Hukam Labs: open-source desktop software for Windows and the web">
@@ -81,7 +81,7 @@
 <!-- Fonts & tasteskill System -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Funnel+Display:wght@400..700&family=Funnel+Sans:wght@400..600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Chivo:wght@400..700&family=Chivo+Mono:wght@400..500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/taste/system.css">
 <link rel="stylesheet" href="/taste/ui/cards.css">
 <link rel="stylesheet" href="/taste/motion/motion.css">
@@ -90,21 +90,27 @@
 <link rel="stylesheet" href="/taste/layout/demo.css">
 <link rel="stylesheet" href="/taste/icons/icon.css">
 <link rel="stylesheet" href="/taste/ui/base.css">
+<link rel="stylesheet" href="/taste/ui/window/fragment.css">
+<link rel="stylesheet" href="/taste/ui/pipeline-board/fragment.css">
+<link rel="stylesheet" href="/taste/ui/terminal-run/fragment.css">
+<link rel="stylesheet" href="/taste/ui/files/fragment.css">
+<link rel="stylesheet" href="/taste/ui/toggles/fragment.css">
+<link rel="stylesheet" href="/taste/diagrams/diagram.css">
 
-<!-- Dealt Palette & Type (stone-blueprint + funnel) -->
+<!-- Dealt Palette & Type (cool-grey-cobalt + chivo) -->
 <style>
 :root {
-  --p-bg: #dfdedb; --p-surface: #d3d2ce; --p-ink: #26251e; --p-muted: #5a5850;
-  --p-accent: #2456d6; --p-accent-ink: #ffffff; --p-action: #2456d6; --p-action-ink: #ffffff;
-  --p-inv-bg: #26251e; --p-inv-surface: #313029; --p-inv-ink: #dfdedb; --p-inv-muted: #9e9d99;
-  --p-inv-accent: #dfdedb; --p-inv-accent-ink: #26251e; --p-inv-action: #dfdedb; --p-inv-action-ink: #26251e;
-  --font-display: "Funnel Display", system-ui, sans-serif;
-  --font-text: "Funnel Sans", system-ui, sans-serif;
-  --font-mono: "DM Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  --p-bg: #eef0f3; --p-surface: #e2e5ea; --p-ink: #0b0c0e; --p-muted: #5d6470;
+  --p-accent: #1f2de6; --p-accent-ink: #ffffff; --p-action: #1f2de6; --p-action-ink: #ffffff;
+  --p-inv-bg: #0b0c0e; --p-inv-surface: #17181a; --p-inv-ink: #eef0f3; --p-inv-muted: #8e8f92;
+  --p-inv-accent: #eef0f3; --p-inv-accent-ink: #0b0c0e; --p-inv-action: #eef0f3; --p-inv-action-ink: #0b0c0e;
+  --font-display: "Chivo", system-ui, sans-serif;
+  --font-text: "Chivo", system-ui, sans-serif;
+  --font-mono: "Chivo Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
   --display-weight: 400;
   --display-tracking: -0.03em;
   --display-tracking-xl: -0.04em;
-  --ly-scale: 0.98;
+  --ly-scale: 0.96;
 }
 </style>
 
@@ -114,45 +120,43 @@
 <script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
 <link rel="modulepreload" href="/taste/moments/moments.js">
 <link rel="modulepreload" href="/taste/moments/lib.js">
-<link rel="modulepreload" href="/taste/moments/pinned-chapters/moment.js">
+<link rel="modulepreload" href="/taste/moments/marquee-row/moment.js">
 
-<!-- Page-specific visual styles -->
+<!-- Page-specific visual styles (strictly inside visuals, app-frame recipe, and directory controls) -->
 <style>
   .brand-svg { width: 26px; height: 26px; border-radius: 7px; display: block; flex-shrink: 0; }
+  .menu-card .panel { --p-h: 184px; }
 
-  /* Blueprint sky lit ground inside the hero rising window & stat panels */
-  .hero__window,
-  .stat-cards .panel {
-    background:
-      radial-gradient(120% 70% at 80% 115%, #3d62b8 0 38%, transparent 40%),
-      radial-gradient(90% 55% at 15% 108%, #587ec9 0 40%, transparent 42%),
-      linear-gradient(#7ea5e0, #bdd3f0 68%, #dfdedb);
-  }
-  .stat-cards .panel::before { display: none; }
-
-  /* Hero typography contrast + app-frame geometry */
+  /* Hero lit cobalt-slate frame & workbench window */
   .hero--centred .hero__lead { color: var(--p-ink); }
-  .d-win--dark .d-win__body { grid-template-columns: 260px 1fr; min-height: 390px; }
-  .d-win--dark .d-win__bar b { color: #eceef0; font-weight: 500; }
+  .hero__window {
+    background:
+      radial-gradient(120% 70% at 80% 115%, #2b44b8 0 38%, transparent 40%),
+      radial-gradient(90% 55% at 15% 108%, #4c6de0 0 40%, transparent 42%),
+      linear-gradient(#7c9be6, #c3d2f2 68%, #eef0f3);
+  }
+  .d-win--dark .d-win__body { grid-template-columns: 264px 1fr; min-height: 368px; }
+  .d-win--dark .d-win__bar b { color: #eef0f3; font-weight: 500; }
   .d-win--dark .d-win__bar .sp { flex: 1; }
   .d-win .ui-pause:focus-visible,
-  .d-win button:focus-visible { outline: 2px solid #ffffff !important; outline-offset: 2px; opacity: 1 !important; background: #2456d6 !important; color: #ffffff !important; }
+  .d-win button:focus-visible { outline: 2px solid #ffffff !important; outline-offset: 2px; opacity: 1 !important; background: #1f2de6 !important; color: #ffffff !important; }
   .hero__window .d-chat { padding: 12px 18px; gap: 7px; }
+  .hero__window .d-msg--me { font-family: var(--font-mono); font-size: 13px; background: #1f2de6; color: #ffffff; }
   .hero__window .d-msg--me small { display: none; }
-  .hero__window .d-msg--bot { max-width: 88%; background: #22262b; color: #e9ecee; }
-  .hero__window .d-msg--bot small { display: inline; margin: 0 0 0 8px; white-space: nowrap; }
+  .hero__window .d-msg--bot { max-width: 90%; background: #17191f; color: #eef0f3; border: 1px solid rgb(255 255 255 / .08); }
+  .hero__window .d-msg--bot small { display: inline; margin: 0 0 0 8px; white-space: nowrap; color: #9aa2b1; }
   .inbox { border-right: 1px solid rgb(255 255 255 / .07); padding: 8px 10px; display: grid; align-content: start; gap: 2px; }
-  .inbox .q { height: 30px; margin-bottom: 4px; border-radius: 8px; background: rgb(255 255 255 / .06); display: flex; align-items: center; padding: 0 10px; color: #b4bac2; font-size: 13px; }
+  .inbox .q { height: 28px; margin-bottom: 4px; border-radius: 7px; background: rgb(255 255 255 / .06); display: flex; align-items: center; padding: 0 10px; color: #b4bac2; font-size: 12.5px; font-family: var(--font-mono); }
   .inbox .t { display: grid; grid-template-columns: 28px 1fr auto; gap: 1px 8px; padding: 6px 8px; border-radius: 8px; font-size: 13px; }
-  .inbox .t.is-on { background: rgb(255 255 255 / .08); }
-  .inbox .t i { grid-row: 1 / span 2; width: 30px; height: 30px; border-radius: 8px; display: grid; place-items: center; font: 600 12px/1 var(--font-mono); font-style: normal; color: #0c0d0f; }
-  .inbox .t b { font-weight: 500; color: #eceef0; }
-  .inbox .t time { color: #8d9399; font-size: 12px; font-family: var(--font-mono); }
-  .inbox .t span { grid-column: 2 / -1; color: #9aa0a6; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .inbox .t.is-on { background: rgb(255 255 255 / .09); }
+  .inbox .t i { grid-row: 1 / span 2; width: 28px; height: 28px; border-radius: 7px; display: grid; place-items: center; font: 600 11.5px/1 var(--font-mono); font-style: normal; color: #0b0c0e; }
+  .inbox .t b { font-weight: 500; color: #eef0f3; }
+  .inbox .t time { color: #8e95a3; font-size: 12px; font-family: var(--font-mono); }
+  .inbox .t span { grid-column: 2 / -1; color: #9aa2b1; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .convo { display: grid; min-width: 0; align-content: start; }
   .acts { display: flex; gap: 8px; }
-  .acts span { height: 30px; padding: 0 12px; border-radius: 8px; display: inline-flex; align-items: center; font-size: 13px; font-weight: 500; background: #dfdedb; color: #26251e; }
-  .acts span + span { background: rgb(255 255 255 / .1); color: #e9ecee; }
+  .acts span { height: 28px; padding: 0 12px; border-radius: 7px; display: inline-flex; align-items: center; font-size: 12.5px; font-weight: 500; background: #eef0f3; color: #0b0c0e; }
+  .acts span + span { background: rgb(255 255 255 / .11); color: #eef0f3; }
 
   @media (max-width: 639px) {
     .hero__window .d-win__bar .sp ~ span { display: none; }
@@ -162,105 +166,106 @@
     .hero__window .d-msg--bot small, .hero__window .d-tool { display: none; }
   }
 
-  /* Stat cards (3 across at 1024+) */
-  .stat-cards .card { --c-text: var(--ink); }
-  .stat-cards strong { display: block; font: var(--display-weight) var(--t-stat)/1 var(--font-display); letter-spacing: var(--display-tracking); }
-  .stat-cards .card > p { margin-top: var(--s-3); color: var(--ink); }
-  .stat-cards .panel { --p-h: 236px; }
-  .stat-cards .stage > .at-rise { --ax: 20px; --ay: 24px; --fit-max: 300px; }
-  .d-pane { background: #181917; color: #e9ecee; border-radius: 12px; padding: 14px 16px; font: 400 13px/1.4 var(--font-text); box-shadow: 0 0 0 1px rgb(255 255 255 / .08), 0 20px 40px -20px rgb(0 0 0 / .6); }
-  .d-pane h5 { margin: 0 0 10px; font: 500 13px/1.3 var(--font-text); color: #c4c7cb; }
-  .d-split { display: flex; height: 8px; border-radius: 99px; overflow: hidden; gap: 2px; margin-bottom: 12px; }
-  .d-split i { display: block; height: 100%; }
-  .d-legend { display: grid; gap: 6px; }
-  .d-legend span { display: flex; align-items: center; gap: 8px; }
-  .d-legend span::before { content: ""; width: 8px; height: 8px; border-radius: 2px; background: var(--c); }
-  .d-legend b { margin-left: auto; font-weight: 500; color: #fff; font-variant-numeric: tabular-nums; }
-  .d-times { display: grid; }
-  .d-times span { display: flex; justify-content: space-between; padding: 7px 0; border-top: 1px solid rgb(255 255 255 / .08); }
-  .d-times span:first-child { border-top: 0; }
-  .d-times b { font-weight: 500; color: #fff; font-family: var(--font-mono); font-size: 12px; }
-  .stat-cards > .card { grid-column: 1 / -1; }
-  @media (min-width: 1024px) { .stat-cards > .card { grid-column: auto / span 4; } }
+  /* Official app-frame recipe (sections-library.md) */
+  .app.ui { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); margin-top: var(--s-6); background: var(--u-bg); border: 1px solid var(--u-border); border-radius: var(--u-r); box-shadow: var(--u-shadow); }
+  .app > .app__pane { position: relative; min-width: 0; min-height: 0; overflow: hidden; }
+  .app > .app__pane + .app__pane { border-left: 1px solid var(--u-line); }
+  .app > .app__pane > .ui-panel { width: 100%; border: 0; border-radius: 0; box-shadow: none; }
+  .app > .app__pane::after { content: ""; position: absolute; inset: auto 0 0 0; height: 64px; background: linear-gradient(transparent, var(--u-bg)); pointer-events: none; }
+  @media (min-width: 1024px) and (max-width: 1279px) { .app.ui { grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); } }
+  @media (max-width: 1023px) {
+    .app.ui { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto minmax(0, 1fr); }
+    .app > .app__pane--list { max-height: 252px; }
+    .app > .app__pane--list::after { display: none; }
+    .app .ui-win__side { display: none; }
+    .app .ui-win__body { grid-template-columns: minmax(0, 1fr); }
+    .app > .app__pane + .app__pane { border-left: 0; border-top: 1px solid var(--u-line); }
+  }
   @media (max-width: 639px) {
-    .stat-cards .panel { --p-h: 148px; }
-    .stat-cards .d-times span:nth-child(n+3) { display: none; }
+    .app.ui { grid-template-rows: minmax(0, 1fr); min-height: 430px; }
+    .app > .app__pane--list { display: none; }
+    .app > .app__pane + .app__pane { border-top: 0; }
   }
 
-  /* Complete 16-Tool Index Controls, Catalog Visual & Paged Grid */
-  #projects.is-expanded { height: auto; min-height: 100svh; }
-  .idx-head { display: grid; grid-template-columns: minmax(0, 1fr) 460px; gap: 16px 24px; align-items: start; margin-bottom: 16px; }
-  .idx-head__left { display: grid; gap: 12px; min-width: 0; }
-  .idx-title-row { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 16px; }
-  .idx-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
-  .idx-tabs { display: flex; flex-wrap: wrap; gap: 6px; }
-  .idx-tab {
-    background: var(--p-surface); border: 1px solid rgb(38 37 30 / .16); color: var(--p-ink);
-    font: 500 13.5px/1 var(--font-text); padding: 10px 12px; border-radius: var(--r-sm, 8px);
-    cursor: pointer; min-height: 44px;
+  /* Capabilities 2x2 open cards */
+  #capabilities .panel { --p-h: 312px; }
+  #capabilities .dg { width: 100%; height: 100%; }
+  @media (max-width: 639px) { #capabilities .panel { --p-h: 180px; } }
+
+  /* Projects section: Marquee + Flagship visual cards (screen 1) + Filterable 16-tool index (screen 2) */
+  #projects.is-expanded { height: auto; min-height: 200svh; }
+  #projects .group,
+  #projects .mo-mq { max-width: 100%; min-width: 0; overflow-x: clip; }
+  #projects .section-head { margin-bottom: var(--s-4); }
+  #projects .mo-mq { margin-bottom: var(--s-4); padding-block: var(--s-2); }
+  .flag-grid .card--open > .panel { --p-h: 214px; margin-top: var(--s-3); }
+  .flag-grid .card--open .link { margin-top: var(--s-2); }
+  @media (max-width: 639px) {
+    .flag-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+    .flag-grid > .card { grid-column: auto / span 1; }
+    .flag-grid > .card:last-child { grid-column: 1 / -1; }
+    .flag-grid .card--open > .panel { --p-h: 92px; margin-top: 8px; }
+    .flag-grid .card--open:last-child > .panel { --p-h: 104px; }
+    .flag-grid .card--open > h3 { font-size: 16px; }
+    .flag-grid .card--open > p { font-size: 13.5px; line-height: 1.35; }
+    .flag-grid .card--open .link { font-size: 13.5px; margin-top: 4px; }
   }
-  .idx-tab.is-on { background: var(--p-ink); color: var(--p-bg); border-color: var(--p-ink); }
-  .idx-search-wrap { display: inline-flex; align-items: center; gap: 8px; flex: 1 1 200px; }
+
+  .idx-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 16px; margin-bottom: 20px; }
+  .idx-tabs { display: flex; flex-wrap: wrap; gap: 6px; }
+  .idx-search-wrap { display: inline-flex; align-items: center; gap: 8px; }
   .idx-search-lbl { font: 500 14px/1 var(--font-text); color: var(--p-ink); }
   .idx-search {
-    background: #ecebe8; border: 1px solid rgb(38 37 30 / .22); color: var(--p-ink);
-    font: 400 14px/1 var(--font-text); padding: 10px 12px; border-radius: var(--r-sm, 8px);
-    flex: 1; min-width: 140px; min-height: 44px;
+    background: #ffffff; border: 1px solid rgb(11 12 14 / .2); color: var(--p-ink);
+    font: 400 14px/1 var(--font-text); padding: 10px 14px; border-radius: var(--r-sm);
+    min-width: 220px; min-height: 44px;
   }
-  .idx-visual { margin: 0; border-radius: var(--r-md, 12px); overflow: hidden; border: 1px solid rgb(38 37 30 / .14); background: #d3d2ce; }
-  .idx-visual img { width: 100%; height: auto; display: block; }
-  .idx-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
-  .idx-pager { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; margin-top: 14px; }
+  .idx-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+  .idx-pager { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; margin-top: 20px; }
   .idx-pager__btns { display: flex; flex-wrap: wrap; gap: 8px; }
-  .idx-pager__btn {
-    background: var(--p-surface); border: 1px solid rgb(38 37 30 / .18); color: var(--p-ink);
-    font: 500 14px/1 var(--font-text); padding: 10px 14px; border-radius: var(--r-sm, 8px);
-    cursor: pointer; min-height: 44px;
-  }
-  .idx-pager__btn.is-on { background: var(--p-ink); color: var(--p-bg); border-color: var(--p-ink); }
-  .idx-pager__btn:disabled { opacity: .45; cursor: not-allowed; }
-  @media (max-width: 1023px) {
-    .idx-head { grid-template-columns: 1fr; }
-  }
-  @media (max-width: 767px) { .idx-grid { grid-template-columns: 1fr; gap: 10px; } .idx-search-wrap { width: 100%; } .idx-search { flex: 1; min-width: 0; } }
+  .idx-tabs .tab,
+  .idx-pager__btns .tab { min-height: 44px; }
 
   .repo-item {
-    background: #ecebe8; border: 1px solid rgb(38 37 30 / .12); border-radius: 12px;
-    padding: 14px 16px; display: grid; grid-template-columns: 36px minmax(0, 1fr) auto; gap: 4px 12px; align-items: center;
+    background: #ffffff; border: 1px solid rgb(11 12 14 / .11); border-radius: var(--r-md);
+    padding: 20px 18px; display: grid; grid-template-columns: 36px minmax(0, 1fr) auto; gap: 4px 12px; align-items: center;
   }
   .repo-item__ico {
     grid-row: 1 / span 2; width: 36px; height: 36px; border-radius: 8px;
-    background: var(--p-bg); border: 1px solid rgb(38 37 30 / .12);
+    background: var(--p-bg); border: 1px solid rgb(11 12 14 / .1);
     display: grid; place-items: center;
   }
   .repo-item__name { font-weight: 600; font-size: 15px; color: var(--p-ink); }
   .repo-item__tag { grid-column: 2; font-size: 13.5px; line-height: 1.35; color: var(--p-ink); }
-  .repo-item__links { grid-row: 1 / span 2; display: flex; gap: 10px; align-items: center; font-size: 13.5px; font-weight: 500; }
+  .repo-item__links { grid-row: 1 / span 2; display: flex; gap: 12px; align-items: center; font-size: 13.5px; font-weight: 500; }
   .repo-item__links a { color: var(--p-accent); min-height: 44px; display: inline-flex; align-items: center; }
   .repo-item__links a.sec { color: var(--p-ink); }
 
-  /* Founder split visual */
-  .founder-frame { margin: 0; border-radius: var(--r-lg, 16px); overflow: hidden; border: 1px solid rgb(38 37 30 / .14); background: #ecebe8; }
-  .founder-frame img { width: 100%; height: auto; display: block; }
-  .rows .rows__name small { display: block; font-weight: 400; color: var(--p-muted); font-size: 14px; }
-
-  /* Ensure close__word, pinned section on mobile, and 320px nav stay clean */
-  .closing__cta.close--word .close__word { line-height: 1.05; padding-top: 0.08em; overflow: visible; max-width: 100%; }
-  @media (max-width: 639px) {
-    .nav:not(.is-open) .nav__actions { display: none; }
-    .nav:not(.is-open) .nav__toggle { margin-left: auto; }
-    #flagship:not(.is-live) .mo-pc__text { gap: 44px; }
-    #flagship:not(.is-live) .mo-pc__steps { gap: 44px; }
-    #flagship:not(.is-live) .mo-pc__step { gap: 12px; }
-    #flagship:not(.is-live) .mo-pc__visual > img { aspect-ratio: 4 / 3; max-height: 36svh; }
-    .closing__cta.close--word .section-head--split { flex-direction: column; align-items: flex-start; gap: 16px; }
-    .closing__cta.close--word .close__word { font-size: clamp(36px, 12vw, 64px); }
-    .repo-item { grid-template-columns: 36px minmax(0, 1fr); padding: 12px 14px; }
-    .repo-item__links { grid-column: 1 / -1; grid-row: auto; padding-top: 2px; }
+  @media (max-width: 767px) {
+    .idx-grid { grid-template-columns: 1fr; gap: 8px; }
+    .idx-search-wrap { width: 100%; }
+    .idx-search { flex: 1; min-width: 0; }
   }
-  @media (max-width: 360px) {
-    .nav .wrap { padding-inline: 14px; }
-    .nav__logo { font-size: 15px; gap: 6px; }
+  @media (max-width: 639px) {
+    .nav__logo { font-size: 16px; gap: 6px; }
+    .nav:not(.is-open) .nav__actions .btn { padding-inline: 10px; font-size: 13px; }
+    .idx-bar { gap: 8px; margin-bottom: 12px; }
+    .idx-tabs { gap: 4px; }
+    .idx-tabs .tab, .idx-pager__btns .tab { padding: 0 10px; font-size: 13px; }
+    .idx-pager { margin-top: 12px; gap: 8px; }
+    .repo-item { grid-template-columns: 32px minmax(0, 1fr); padding: 10px 12px; gap: 2px 10px; }
+    .repo-item__ico { width: 32px; height: 32px; }
+    .repo-item__links { grid-column: 1 / -1; grid-row: auto; padding-top: 0; }
+    .faq .faq__item { padding: 12px 0; }
+  }
+
+  /* 320px narrow phone header fit without hiding actions at 390px */
+  @media (max-width: 359px) {
+    :root { --gut: 12px; }
+    .nav__bar { gap: 6px; }
+    .nav__logo { font-size: 14px; gap: 5px; }
+    .brand-svg { width: 20px; height: 20px; }
+    .nav:not(.is-open) .nav__actions .btn { padding-inline: 8px; font-size: 12px; }
   }
 </style>
 </head>
@@ -275,32 +280,31 @@
     </a>
     <nav class="nav__links" aria-label="Main">
       <div class="nav__item">
-        <a class="nav__link" href="#flagship">Tools <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a class="nav__link" href="#projects">Tools <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
         <div class="nav__menu">
           <div class="wrap grid">
-            <div class="menu-col span-3">
-              <p class="t-label">Windows desktop</p>
-              <a href="https://ytmp3.likehukam.com/" target="_blank" rel="noopener noreferrer">Hukam MP3 v2.0.0<span>2.97 MB YouTube to MP3 app</span></a>
-              <a href="/projects/hukam-ai-upscaler/">Hukam AI Upscaler Pro<span>Vulkan 4x Real-ESRGAN binary</span></a>
-              <a href="/projects/birefnet-bg-remover/">BiRefNet BG Remover<span>Offline background removal</span></a>
-            </div>
-            <div class="menu-col span-3">
-              <p class="t-label">Web &amp; automation</p>
-              <a href="/projects/hukam-flow/">Hukam Flow v6.3.1<span>Chrome MV3 workflow extension</span></a>
-              <a href="/projects/svg-magic-cleaner/">SVG Magic Cleaner<span>In-browser WebGPU vectorizer</span></a>
-              <a href="/projects/vector-craft-studio/">Vector Craft Studio<span>Multi-layer Potrace SVG tool</span></a>
-            </div>
-            <a class="menu-card span-3 start-10" href="https://ytmp3.likehukam.com/" target="_blank" rel="noopener noreferrer">
-              <div class="panel"><img class="frame__img" src="/assets/showcase/chapter-mp3.png" alt="Hukam MP3 v2.0.0 desktop downloader queue"></div>
+            <a class="menu-card span-4" href="https://ytmp3.likehukam.com/" target="_blank" rel="noopener noreferrer">
+              <div class="panel"><img class="frame__img" src="/assets/showcase/chapter-mp3.png" alt="Hukam MP3 v2.0.0 Windows desktop downloader"></div>
               <span class="t-card">Hukam MP3 v2.0.0</span>
-              <span class="t-small muted">Dedicated site and 2.97 MB setup.</span>
+              <span class="t-small muted">2.97 MB Rust + Tauri MP3 downloader for Windows.</span>
+            </a>
+            <a class="menu-card span-4" href="/projects/hukam-ai-upscaler/">
+              <div class="panel"><img class="frame__img" src="/assets/showcase/upscaler-upscaled.jpg" alt="4x Vulkan Real-ESRGAN upscaled photo"></div>
+              <span class="t-card">Hukam AI Upscaler Pro</span>
+              <span class="t-small muted">4x Vulkan Real-ESRGAN super-resolution binary.</span>
+            </a>
+            <a class="menu-card span-4" href="/projects/hukam-flow/">
+              <div class="panel"><img class="frame__img" src="/assets/showcase/chapter-flow.png" alt="Hukam Flow v6.3.1 Chrome extension queue"></div>
+              <span class="t-card">Hukam Flow v6.3.1</span>
+              <span class="t-small muted">Manifest V3 automation queue for Google Flow.</span>
             </a>
           </div>
         </div>
       </div>
-      <div class="nav__item"><a class="nav__link" href="#projects">All 16 tools</a></div>
-      <div class="nav__item"><a class="nav__link" href="#founder">Founder</a></div>
-      <div class="nav__item"><a class="nav__link" href="https://ytmp3.likehukam.com/" target="_blank" rel="noopener noreferrer">Hukam MP3</a></div>
+      <div class="nav__item"><a class="nav__link" href="#workbench">Workbench</a></div>
+      <div class="nav__item"><a class="nav__link" href="#capabilities">Capabilities</a></div>
+      <div class="nav__item"><a class="nav__link" href="#faq">Questions</a></div>
+      <div class="nav__item"><a class="nav__link" href="#projects">Directory</a></div>
     </nav>
     <div class="nav__actions">
       <a class="nav__link" href="https://github.com/hellohukam" target="_blank" rel="noopener noreferrer">GitHub</a>
@@ -313,7 +317,7 @@
 </header>
 
 <main id="top">
-  <!-- HERO: Centred over rising product window (dealt) -->
+  <!-- SCREEN 1: HERO (centred over rising release workbench window) -->
   <section class="hero hero--centred" data-enter aria-labelledby="hero-h">
     <div class="wrap"><div class="hero-text">
       <div class="hero__c">
@@ -329,27 +333,27 @@
         </div>
       </div>
 
-      <div class="hero__window" role="img" aria-label="Hukam Labs open-source desktop software catalog showing Hukam MP3 v2.0.0, Hukam AI Upscaler Pro and Hukam Flow">
+      <div class="hero__window" role="img" aria-label="Hukam Labs release workbench displaying Hukam MP3 v2.0.0, Hukam AI Upscaler Pro and Hukam Flow">
         <div class="ly-piece d-win d-win--dark" aria-hidden="true">
           <div class="d-win__bar">
             <span class="d-win__dots"><i></i><i></i><i></i></span>
-            <span><b>Hukam Labs</b> · 16 Open-Source Releases</span>
+            <span><b>Hukam Labs</b> · Release Workbench</span>
             <span class="sp"></span>
-            <span>Windows x64 · MIT / GPL</span>
+            <span>16 Repos · Windows x64 · MIT / GPL</span>
           </div>
           <div class="d-win__body">
             <div class="inbox">
-              <div class="q">Filter 16 tools</div>
-              <div class="t is-on"><i style="background:#5ab9fc">MP</i><b>Hukam MP3</b><time>v2.0</time><span>2.97 MB Rust + Tauri MP3 app</span></div>
-              <div class="t"><i style="background:#f3c98b">UP</i><b>AI Upscaler Pro</b><time>v1.0</time><span>Vulkan 4x Real-ESRGAN binary</span></div>
-              <div class="t"><i style="background:#9fd3b5">FL</i><b>Hukam Flow</b><time>v6.3</time><span>Chrome MV3 batch automation</span></div>
+              <div class="q">hellohukam / releases</div>
+              <div class="t is-on"><i style="background:#60a5fa">MP</i><b>Hukam MP3</b><time>v2.0</time><span>2.97 MB Rust + Tauri MP3 app</span></div>
+              <div class="t"><i style="background:#34d399">UP</i><b>AI Upscaler Pro</b><time>v1.0</time><span>Vulkan 4x Real-ESRGAN binary</span></div>
+              <div class="t"><i style="background:#fbbf24">FL</i><b>Hukam Flow</b><time>v6.3</time><span>Chrome MV3 batch automation</span></div>
             </div>
             <div class="convo">
               <div class="d-chat" data-ly-steps="900">
-                <div class="d-msg d-msg--me">Build local-first Windows apps with zero ads or tracking.</div>
-                <div class="d-tool" data-step>Checking 16 public GitHub repositories under hellohukam</div>
-                <div class="d-msg d-msg--bot" data-step>Hukam MP3 v2.0.0 ships as a 2.97 MB Windows installer with 320 kbps audio, bulk .txt import, smart fallback and one-click yt-dlp updates.<small>MIT · 0 KB telemetry</small></div>
-                <div class="acts" data-step><span>Download Setup</span><span>View Source</span></div>
+                <div class="d-msg d-msg--me">$ hukam-mp3 --320k links.txt</div>
+                <div class="d-tool" data-step>Client chain: Web -&gt; iOS -&gt; Android VR · Embedding ID3 art</div>
+                <div class="d-msg d-msg--bot" data-step>Saved 2 tracks at 320 kbps MP3 locally. Setup 2.97 MB · Portable 10.47 MB.<small>MIT · 0 KB telemetry</small></div>
+                <div class="acts" data-step><span>Setup 2.97 MB</span><span>Portable 10.47 MB</span></div>
               </div>
             </div>
           </div>
@@ -358,187 +362,429 @@
     </div></div>
   </section>
 
-  <!-- MOMENT: pinned-chapters (dealt, 2 screens) -->
-  <section class="section" id="flagship" style="--h: 2" data-moment="pinned-chapters" aria-labelledby="flagship-h">
-    <div class="wrap mo-pc__grid">
-      <div class="mo-pc__text">
-        <h2 id="flagship-h">Three flagship Hukam Labs tools</h2>
-        <ol class="mo-pc__steps">
-          <li class="mo-pc__step">
-            <h3>Hukam MP3 v2.0.0 desktop app</h3>
-            <p>A 2.97 MB Rust and Tauri app for Windows that downloads single links or bulk .txt lists as 320 kbps MP3 files with smart client fallback and one-click engine updates.</p>
-            <figure class="mo-pc__visual"><img src="/assets/showcase/chapter-mp3.png" alt="Hukam MP3 v2.0.0 live download queue showing 320 kbps MP3 conversion" width="1400" height="960"></figure>
-          </li>
-          <li class="mo-pc__step">
-            <h3>Hukam AI Upscaler Pro binary</h3>
-            <p>Hardware-accelerated 4x Real-ESRGAN super-resolution on NVIDIA, AMD and Intel GPUs via Vulkan NCNN with zero Python or CUDA drivers needed.</p>
-            <figure class="mo-pc__visual"><img src="/assets/showcase/upscaler-upscaled.jpg" alt="4x Vulkan Real-ESRGAN upscaled photograph produced by Hukam AI Upscaler Pro" width="1400" height="960"></figure>
-          </li>
-          <li class="mo-pc__step">
-            <h3>Hukam Flow Chrome extension</h3>
-            <p>Manifest V3 automation for Google Flow image and video batches with persistent queues, automatic file naming and crash-safe state recovery.</p>
-            <figure class="mo-pc__visual"><img src="/assets/showcase/chapter-flow.png" alt="Hukam Flow v6.3.1 Chrome extension batch prompt and download pipeline" width="1400" height="960"></figure>
-          </li>
-        </ol>
-      </div>
-      <div class="mo-pc__visuals frame"></div>
-    </div>
-  </section>
-
-  <!-- NUMBERS: 3 architectural stat cards (1 screen) -->
-  <section class="section" id="numbers" aria-labelledby="numbers-h">
+  <!-- SCREEN 2: APP-FRAME on dealt dark-band (.ground-inverse) -->
+  <section class="section ground-inverse" id="workbench" aria-labelledby="workbench-h">
     <div class="wrap">
-      <div class="section-head section-head--center">
-        <h2 id="numbers-h">Software built to stay on your desk. <span class="muted">Measured across all 16 Hukam Labs repositories.</span></h2>
+      <div class="grid">
+        <div class="span-5">
+          <h2 id="workbench-h">Hukam Labs offline release workspace</h2>
+        </div>
+        <div class="span-6 start-7 stack-4">
+          <p class="t-lead">Inspect every desktop app, AI utility and browser extension from one local catalog. Source code, checksums and direct Windows installers stay open on GitHub.</p>
+          <a class="link" href="https://ytmp3.likehukam.com/" target="_blank" rel="noopener noreferrer">Open Hukam MP3 v2.0.0</a>
+        </div>
       </div>
-      <div class="grid stat-cards">
-        <article class="card card--row">
-          <strong>16</strong>
-          <p>open-source tools published under hellohukam</p>
-          <div class="panel panel--inset" role="img" aria-label="16 repositories split into 7 AI and media tools, 5 creative utilities and 4 developer and automation tools">
-            <div class="stage"><div class="at-rise fit"><div class="d-pane" aria-hidden="true">
-              <h5>16 public repositories</h5>
-              <div class="d-split"><i style="width:44%; background:#5ab9fc"></i><i style="width:31%; background:#34d399"></i><i style="width:25%; background:#f3c98b"></i></div>
-              <div class="d-legend"><span style="--c:#5ab9fc">AI &amp; Media<b>7</b></span><span style="--c:#34d399">Creative Utilities<b>5</b></span><span style="--c:#f3c98b">Dev &amp; Automation<b>4</b></span></div>
-            </div></div></div>
-          </div>
-        </article>
 
-        <article class="card card--row">
-          <strong>2.97 MB</strong>
-          <p>size of the latest Rust + Tauri Windows installer</p>
-          <div class="panel panel--inset" role="img" aria-label="Direct Windows binaries for Hukam MP3 Setup, Portable EXE and Hukam AI Upscaler">
-            <div class="stage"><div class="at-rise fit"><div class="d-pane" aria-hidden="true">
-              <h5>Direct Windows releases</h5>
-              <div class="d-times">
-                <span>Hukam MP3 Setup<b>2.97 MB</b></span>
-                <span>Hukam MP3 Portable<b>10.47 MB</b></span>
-                <span>AI Upscaler Pro<b>55 MB</b></span>
-              </div>
-            </div></div></div>
-          </div>
-        </article>
-
-        <article class="card card--row">
-          <strong>0 KB</strong>
-          <p>telemetry, tracking beacons or cloud paywalls</p>
-          <div class="panel panel--inset" role="img" aria-label="Local-first privacy guarantees: MIT and GPL license, zero analytics and offline execution">
-            <div class="stage"><div class="at-rise fit"><div class="d-pane" aria-hidden="true">
-              <h5>Privacy defaults</h5>
-              <div class="d-times">
-                <span>Analytics &amp; ads<b>None</b></span>
-                <span>License<b>MIT / GPL</b></span>
-                <span>Execution<b>Local PC</b></span>
-              </div>
-            </div></div></div>
-          </div>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- COMPLETE OPEN-SOURCE INDEX (1 screen desktop, 2 screens mobile, paginated & searchable across all 16 tools) -->
-  <section class="section" id="projects" style="--h: 1; --hm: 2" aria-labelledby="projects-h">
-    <div class="wrap">
-      <div class="idx-head">
-        <div class="idx-head__left">
-          <div class="idx-title-row">
-            <h2 id="projects-h">Complete Hukam Labs index</h2>
-            <span id="projects-count" class="t-small muted">Showing 1–8 of 16 tools</span>
-          </div>
-          <div class="idx-bar">
-            <div class="idx-tabs" id="filter-pills" role="tablist" aria-label="Filter projects by category">
-              <button type="button" class="idx-tab is-on" data-filter="all">All (16)</button>
-              <button type="button" class="idx-tab" data-filter="ai">AI &amp; Media</button>
-              <button type="button" class="idx-tab" data-filter="developer">Developer</button>
-              <button type="button" class="idx-tab" data-filter="creative">Creative</button>
+      <div class="ui app fill" role="img" aria-label="Hukam Labs workspace listing 10 open-source releases beside the live Rust and Tauri build pipeline for Hukam MP3 v2.0.0" data-ui-pause-host>
+        <div class="app__pane app__pane--list">
+          <div class="ui ui-panel ui-win" data-ui="window" data-open="Active" data-work="Building" data-done="Released">
+            <div class="ui-win__bar">
+              <span class="ui-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="ui-win__crumb">Hukam Labs <i>/</i> <b>Releases</b></span>
+              <span class="ui-spacer"></span>
+              <span class="ui-win__search" aria-hidden="true"><svg class="ui-icon" viewBox="0 0 16 16"><circle cx="7" cy="7" r="4.5"/><path d="m10.5 10.5 3 3"/></svg><span class="ui-win__ph">Filter</span><span class="ui-kbd">/</span></span>
             </div>
-            <div class="idx-search-wrap">
-              <label class="idx-search-lbl" for="project-search">Search</label>
-              <input id="project-search" class="idx-search" type="search" placeholder="Rust, MP3, Vulkan, SVG" autocomplete="off">
+            <div class="ui-win__body">
+              <nav class="ui-win__side" aria-hidden="true">
+                <span class="ui-win__nav is-on">All<em>16</em></span>
+                <span class="ui-win__nav">AI &amp; Media<em>7</em></span>
+                <span class="ui-win__nav">Creative<em>5</em></span>
+                <span class="ui-win__nav">Dev<em>4</em></span>
+                <span class="ui-win__label">Licenses</span>
+                <span class="ui-win__nav"><span class="ui-win__hash">#</span>MIT</span>
+                <span class="ui-win__nav"><span class="ui-win__hash">#</span>GPL-3.0</span>
+              </nav>
+              <div class="ui-win__main">
+                <div class="ui-win__cols" aria-hidden="true"><span>Tool</span><span>Build</span><span>Status</span><span>Tag</span></div>
+                <ul class="ui-win__rows">
+                  <li class="ui-win__row" data-row><span class="ui-avatar" data-tone="1">MP</span><span class="ui-win__who">Hukam MP3</span><span class="ui-win__sub">Rust + Tauri · 2.97 MB Setup</span><span class="ui-win__st is-done" data-st>Released</span><span class="ui-win__age">v2.0</span></li>
+                  <li class="ui-win__row" data-row><span class="ui-avatar" data-tone="3">UP</span><span class="ui-win__who">AI Upscaler Pro</span><span class="ui-win__sub">Vulkan 4x Real-ESRGAN</span><span class="ui-win__st is-done" data-st>Released</span><span class="ui-win__age">v1.0</span></li>
+                  <li class="ui-win__row" data-row><span class="ui-avatar" data-tone="4">FL</span><span class="ui-win__who">Hukam Flow</span><span class="ui-win__sub">Chrome MV3 queue runner</span><span class="ui-win__st is-done" data-st>Released</span><span class="ui-win__age">v6.3</span></li>
+                  <li class="ui-win__row" data-row><span class="ui-avatar" data-tone="2">SV</span><span class="ui-win__who">SVG Magic Cleaner</span><span class="ui-win__sub">WebGPU local vectorizer</span><span class="ui-win__st is-done" data-st>Released</span><span class="ui-win__age">MIT</span></li>
+                  <li class="ui-win__row" data-row><span class="ui-avatar" data-tone="5">BG</span><span class="ui-win__who">BiRefNet BG</span><span class="ui-win__sub">Offline alpha cutout app</span><span class="ui-win__st is-done" data-st>Released</span><span class="ui-win__age">MIT</span></li>
+                  <li class="ui-win__row" data-row><span class="ui-avatar" data-tone="1">VC</span><span class="ui-win__who">Vector Craft Studio</span><span class="ui-win__sub">Multi-layer Potrace SVG</span><span class="ui-win__st is-done" data-st>Released</span><span class="ui-win__age">MIT</span></li>
+                  <li class="ui-win__row" data-row><span class="ui-avatar" data-tone="3">FR</span><span class="ui-win__who">Forensic Repair</span><span class="ui-win__sub">Artifact restoration tool</span><span class="ui-win__st is-done" data-st>Released</span><span class="ui-win__age">MIT</span></li>
+                  <li class="ui-win__row" data-row><span class="ui-avatar" data-tone="4">BS</span><span class="ui-win__who">Batch SVG Sanitizer</span><span class="ui-win__sub">Bulk path &amp; XML cleanup</span><span class="ui-win__st is-done" data-st>Released</span><span class="ui-win__age">MIT</span></li>
+                  <li class="ui-win__row" data-row><span class="ui-avatar" data-tone="2">EX</span><span class="ui-win__who">Prompt EXIF Reader</span><span class="ui-win__sub">ComfyUI &amp; SD metadata</span><span class="ui-win__st is-done" data-st>Released</span><span class="ui-win__age">MIT</span></li>
+                  <li class="ui-win__row" data-row><span class="ui-avatar" data-tone="5">HL</span><span class="ui-win__who">Hukam Labs Web</span><span class="ui-win__sub">Multi-page Vite catalog</span><span class="ui-win__st is-done" data-st>Released</span><span class="ui-win__age">MIT</span></li>
+                </ul>
+              </div>
             </div>
           </div>
         </div>
-        <figure class="idx-visual">
-          <img src="/assets/showcase/index-catalog.png" alt="Three open-source software stacks across 16 Hukam Labs tools: AI and Media, Creative Utilities and Developer Automation" width="1280" height="420" loading="lazy">
-        </figure>
-      </div>
 
-      <div id="projects-grid" class="idx-grid"></div>
-
-      <div class="idx-pager" id="projects-pager">
-        <span id="projects-page-info" class="t-small muted">Page 1 of 2 · All 16 open-source tools</span>
-        <div class="idx-pager__btns">
-          <button type="button" class="idx-pager__btn is-on" id="pager-p1">1–8</button>
-          <button type="button" class="idx-pager__btn" id="pager-p2">9–16</button>
-          <button type="button" class="idx-pager__btn" id="pager-all">Show all 16</button>
+        <div class="app__pane app__pane--open" data-ui-loop>
+          <div class="ui ui-panel ui-pipe" data-ui="pipeline-board">
+            <div class="ui-pipe__head">
+              <svg class="ui-icon ui-pipe__branch" viewBox="0 0 16 16" aria-hidden="true"><circle cx="4.5" cy="3.5" r="1.5"/><circle cx="4.5" cy="12.5" r="1.5"/><circle cx="11.5" cy="5" r="1.5"/><path d="M4.5 5v6M11.5 6.5c0 2.6-2.2 3.6-5.6 4.6"/></svg>
+              <span class="ui-pipe__repo">hellohukam/yt-audio-extractor-gui</span><i class="ui-pipe__slash">/</i><code class="ui-pipe__ref">main</code>
+              <span class="ui-pipe__run">v2.0.0</span>
+              <span class="ui-spacer"></span>
+              <span class="ui-pipe__total"><svg class="ui-icon" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8.5" r="5.5"/><path d="M8 5.5v3l2 1.25M6.5 1.75h3"/></svg><span data-pipe-total>48s</span></span>
+              <span class="ui-chip ui-chip--ink ui-chip--live ui-pipe__chip" data-pipe-chip data-done="Published">Building</span>
+            </div>
+            <div class="ui-pipe__commit">
+              <span class="ui-avatar" data-tone="1">WA</span>
+              <span class="ui-pipe__msg">Rust + Tauri v2 installer</span>
+              <code class="ui-pipe__sha">8222e57</code>
+              <button class="ui-btn ui-btn--ghost ui-btn--sm ui-pipe__btn" type="button" tabindex="-1" data-pipe-btn data-done="Rebuild">Stop</button>
+            </div>
+            <ol class="ui-pipe__steps">
+              <li class="ui-pipe__step is-done" data-step="checkout"><span class="ui-pipe__ico"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4.5 8.2 2.3 2.3 4.7-5"/></svg></span><span class="ui-pipe__name"><span class="ui-pipe__tool" aria-hidden="true"><img src="/taste/ui/icons/git.svg" alt=""></span><span class="ui-pipe__nm">Fetch</span></span><code class="ui-pipe__cmd">git checkout v2.0.0</code><span class="ui-pipe__time" data-time>3s</span><span class="ui-pipe__bar"><i></i></span></li>
+              <li class="ui-pipe__step is-done" data-step="install"><span class="ui-pipe__ico"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4.5 8.2 2.3 2.3 4.7-5"/></svg></span><span class="ui-pipe__name"><span class="ui-pipe__tool" aria-hidden="true"><img src="/taste/icons/rust.svg" alt=""></span><span class="ui-pipe__nm">Build</span></span><code class="ui-pipe__cmd">cargo tauri build</code><span class="ui-pipe__time" data-time>24s</span><span class="ui-pipe__bar"><i></i></span></li>
+              <li class="ui-pipe__step is-run" data-step="test" style="--k:0.65"><span class="ui-pipe__ico"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4.5 8.2 2.3 2.3 4.7-5"/></svg></span><span class="ui-pipe__name"><span class="ui-pipe__tool" aria-hidden="true"><img src="/taste/icons/ffmpeg.svg" alt=""></span><span class="ui-pipe__nm">Test</span></span><code class="ui-pipe__cmd">verify-mp3 --320k</code><span class="ui-pipe__time" data-time="11s">7s</span><span class="ui-pipe__bar"><i></i></span></li>
+              <li class="ui-pipe__step" data-step="build"><span class="ui-pipe__ico"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4.5 8.2 2.3 2.3 4.7-5"/></svg></span><span class="ui-pipe__name"><span class="ui-pipe__tool" aria-hidden="true"><img src="/taste/icons/windows.svg" alt=""></span><span class="ui-pipe__nm">Pack</span></span><code class="ui-pipe__cmd">makensis x64</code><span class="ui-pipe__time" data-time="6s">Queued</span><span class="ui-pipe__bar"><i></i></span></li>
+              <li class="ui-pipe__step" data-step="deploy"><span class="ui-pipe__ico"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4.5 8.2 2.3 2.3 4.7-5"/></svg></span><span class="ui-pipe__name"><span class="ui-pipe__tool" aria-hidden="true"><img src="/taste/ui/icons/github.svg" alt=""></span><span class="ui-pipe__nm">Ship</span></span><code class="ui-pipe__cmd">gh release upload</code><span class="ui-pipe__time" data-time="4s">Queued</span><span class="ui-pipe__bar"><i></i></span></li>
+            </ol>
+            <div class="ui-pipe__log" aria-hidden="true">
+              <span class="ui-pipe__line" data-step="checkout"><b>$</b>git checkout v2.0.0 -- hellohukam/yt-audio-extractor-gui</span>
+              <span class="ui-pipe__line" data-step="checkout">HEAD is now at 8222e57 Ship Rust + Tauri v2 installer</span>
+              <span class="ui-pipe__line" data-step="install"><b>$</b>cargo tauri build --target x86_64-pc-windows-msvc</span>
+              <span class="ui-pipe__line" data-step="install">Compiled hukam-mp3 v2.0.0 in 24.1s (release profile)</span>
+              <span class="ui-pipe__line is-on" data-step="test"><b>$</b>verify-mp3 --320k --fallback web,ios,android_vr</span>
+              <span class="ui-pipe__line is-on" data-step="test">izSUAe1vbSA.mp3: 320 kbps ID3v2.4 cover embedded (OK)</span>
+              <span class="ui-pipe__line is-on" data-step="test">05gfsFAZpnM.mp3: 320 kbps ID3v2.4 cover embedded (OK)</span>
+              <span class="ui-pipe__line" data-step="build"><b>$</b>makensis Hukam-YT-MP3-Downloader_2.0.0_x64-setup.exe</span>
+              <span class="ui-pipe__line" data-step="build">Output installer: 2.97 MB · Portable binary: 10.47 MB</span>
+              <span class="ui-pipe__line" data-step="deploy"><b>$</b>gh release upload v2.0.0 --clobber</span>
+              <span class="ui-pipe__line" data-step="deploy">Published to github.com/hellohukam and ytmp3.likehukam.com</span>
+            </div>
+          </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- FOUNDER & PRINCIPLES (1 screen) -->
-  <section class="section" id="founder" aria-labelledby="founder-h">
-    <div class="wrap grid grid--top">
-      <div class="span-6">
+  <!-- SCREEN 3 & 4: FEATURES-2X2 (2 screens .g2, open cards on cool off-white ground) -->
+  <section class="section g2" id="capabilities" aria-labelledby="cap-h">
+    <div class="wrap">
+      <div class="group">
         <div class="section-head">
-          <h2 id="founder-h">Built by Waleed Ahmad</h2>
-          <p>Every tool in Hukam Labs started from a real workflow bottleneck, shipped open source under MIT or GPL.</p>
+          <h2 id="cap-h">Built for local speed. <span class="muted">Four engineering pillars across all 16 tools.</span></h2>
         </div>
-        <ul class="rows">
-          <li><span class="rows__name">Local execution first<small>Files, images, audio and cookies stay on your own Windows PC.</small></span><span class="rows__value">Offline</span></li>
-          <li><span class="rows__name">Single-file installers<small>Pre-built Windows executables with automatic engine setup.</small></span><span class="rows__value">Win x64</span></li>
-          <li><span class="rows__name">Zero ads or paywalls<small>No subscriptions, no pop-ups and no tracking requests.</small></span><span class="rows__value">0 KB</span></li>
-          <li><span class="rows__name">Open source on GitHub<small>Readable repositories anyone can audit, build or fork.</small></span><span class="rows__value">MIT / GPL</span></li>
-        </ul>
-        <div class="btn-row">
-          <a class="btn btn--primary" href="https://likehukam.com/" target="_blank" rel="noopener noreferrer">Open founder portfolio</a>
-          <a class="btn btn--secondary" href="https://github.com/hellohukam" target="_blank" rel="noopener noreferrer">Open GitHub profile</a>
+
+        <div class="grid">
+          <article class="card card--open card--row span-6">
+            <h3>Downloads YouTube audio with fallback</h3>
+            <p>Chains Web, iOS and Android clients automatically, embeds ID3 album art and updates yt-dlp in one click.</p>
+            <div class="panel" role="img" aria-label="Terminal run showing hukam-mp3 converting bulk YouTube links to 320 kbps MP3">
+              <div class="stage stage--fade-b">
+                <div class="at-rise fit to-edge" style="--fit-max: 440px; --ax: max(24px, 50% - 220px); --ay: 36px; --ay-sm: 24px">
+                  <div class="ui ui-panel ui-term" data-ui="terminal-run" data-ui-still>
+                    <div class="ui-term__head">
+                      <span class="ui-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                      <span class="ui-term__title">hukam-mp3</span>
+                      <span class="ui-meta">win64</span>
+                      <span class="ui-spacer"></span>
+                      <span class="ui-chip ui-chip--plain ui-term__branch">v2.0.0</span>
+                    </div>
+                    <div class="ui-term__screen" data-term-screen>
+                      <div class="ui-term__track" data-term-track>
+                        <div class="ui-term__ln ui-term__cmd"><span class="ui-term__cwd">~/music</span><span class="ui-term__sig">$</span><span class="ui-term__typed" data-term-cmd>hukam-mp3 --320k</span></div>
+                        <div class="ui-term__ln ui-term__meter" data-term-out data-term-meter><span class="ui-term__bar" style="--p:1"><i></i></span><span class="ui-term__count" data-term-count>3 of 3 tracks</span></div>
+                        <div class="ui-term__ln ui-term__log" data-term-out data-term-step><svg class="ui-term__tick" viewBox="0 0 16 16" aria-hidden="true"><path d="m3.5 8.4 2.8 2.8 6.2-6.4"/></svg><span class="ui-term__path">yt-dlp engine verified</span><span class="ui-term__n">latest</span><span class="ui-term__t">180ms</span></div>
+                        <div class="ui-term__ln ui-term__log" data-term-out data-term-step><svg class="ui-term__tick" viewBox="0 0 16 16" aria-hidden="true"><path d="m3.5 8.4 2.8 2.8 6.2-6.4"/></svg><span class="ui-term__path">track-01.mp3 (Web)</span><span class="ui-term__n">320k</span><span class="ui-term__t">2.1s</span></div>
+                        <div class="ui-term__ln ui-term__log" data-term-out data-term-step><svg class="ui-term__tick" viewBox="0 0 16 16" aria-hidden="true"><path d="m3.5 8.4 2.8 2.8 6.2-6.4"/></svg><span class="ui-term__path">track-02.mp3 (iOS)</span><span class="ui-term__n">320k</span><span class="ui-term__t">1.9s</span></div>
+                        <div class="ui-term__ln ui-term__done" data-term-out data-term-done><span class="ui-term__ok"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4.5 8.3 2.4 2.4 4.6-5"/></svg></span><b>Saved</b><span class="ui-term__dim">ID3 + cover art</span></div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="card card--open card--row span-6">
+            <h3>Connects Windows engines without cloud</h3>
+            <p>Combines Rust, Tauri, Vulkan GPU shaders, FFmpeg and Chrome MV3 directly on your local Windows machine.</p>
+            <div class="panel">
+              <div class="dg" data-icon-base="/taste/icons" data-diagram><script type="application/json">{
+                "layout": "hub",
+                "size": "card",
+                "ground": "rings",
+                "alt": "Hukam Labs connects Rust, Tauri, Chrome, Python, FFmpeg and GitHub locally.",
+                "center": { "label": "Windows PC", "icon": "windows" },
+                "spokes": [
+                  { "label": "Rust", "icon": "rust" },
+                  { "label": "Tauri", "icon": "tauri" },
+                  { "label": "Chrome", "icon": "chrome" },
+                  { "label": "Python", "icon": "python" },
+                  { "label": "FFmpeg", "icon": "ffmpeg" },
+                  { "label": "GitHub", "icon": "github" }
+                ],
+                "motion": { "pulse": "none" }
+              }</script></div>
+            </div>
+          </article>
         </div>
       </div>
-      <figure class="founder-frame span-6 start-7">
-        <img src="/og-image.png" alt="Hukam Labs stone and blueprint brand card showing 16 open-source tools" width="1200" height="630" loading="lazy">
-      </figure>
+
+      <div class="grid">
+        <article class="card card--open card--row span-6">
+          <h3>Processes media batches offline</h3>
+          <p>Export 320 kbps audio, 4x upscaled photos, sanitized SVGs and transparent cutouts without uploading files.</p>
+          <div class="panel" role="img" aria-label="Local batch outputs exported by Hukam Labs tools">
+            <div class="stage stage--fade-b">
+              <div class="at-rise fit" style="--fit-max: 440px; --ax: max(24px, 50% - 220px); --ay: 44px; --ay-sm: 24px">
+                <div class="ui ui-files" data-ui="files" data-ui-still data-reading="Exporting {n} of {total}">
+                  <div class="ui-files__status"><span class="ui-dot"></span><span data-files-status>6 local exports ready</span></div>
+                  <ul class="ui-files__grid">
+                    <li class="ui-file is-done">
+                      <span class="ui-file__icon"><img src="/taste/icons/ffmpeg.svg" alt=""></span>
+                      <span class="ui-file__name">session-320k.mp3</span>
+                      <span class="ui-file__kind">Hukam MP3</span>
+                      <span class="ui-file__bar"><i></i></span>
+                      <span class="ui-file__check"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4.5 8.2 2.3 2.3 4.7-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                    </li>
+                    <li class="ui-file is-done">
+                      <span class="ui-file__icon"><img src="/taste/icons/windows.svg" alt=""></span>
+                      <span class="ui-file__name">portrait-4x.png</span>
+                      <span class="ui-file__kind">Upscaler Pro</span>
+                      <span class="ui-file__bar"><i></i></span>
+                      <span class="ui-file__check"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4.5 8.2 2.3 2.3 4.7-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                    </li>
+                    <li class="ui-file is-done">
+                      <span class="ui-file__icon"><img src="/taste/icons/svg.svg" alt=""></span>
+                      <span class="ui-file__name">mark-clean.svg</span>
+                      <span class="ui-file__kind">SVG Cleaner</span>
+                      <span class="ui-file__bar"><i></i></span>
+                      <span class="ui-file__check"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4.5 8.2 2.3 2.3 4.7-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                    </li>
+                    <li class="ui-file is-done">
+                      <span class="ui-file__icon"><img src="/taste/icons/chrome.svg" alt=""></span>
+                      <span class="ui-file__name">flow-batch.mp4</span>
+                      <span class="ui-file__kind">Hukam Flow</span>
+                      <span class="ui-file__bar"><i></i></span>
+                      <span class="ui-file__check"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4.5 8.2 2.3 2.3 4.7-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                    </li>
+                    <li class="ui-file is-done">
+                      <span class="ui-file__icon"><img src="/taste/icons/python.svg" alt=""></span>
+                      <span class="ui-file__name">cutout-alpha.png</span>
+                      <span class="ui-file__kind">BiRefNet BG</span>
+                      <span class="ui-file__bar"><i></i></span>
+                      <span class="ui-file__check"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4.5 8.2 2.3 2.3 4.7-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                    </li>
+                    <li class="ui-file is-done">
+                      <span class="ui-file__icon"><img src="/taste/ui/icons/md.svg" alt=""></span>
+                      <span class="ui-file__name">prompt-exif.json</span>
+                      <span class="ui-file__kind">EXIF Reader</span>
+                      <span class="ui-file__bar"><i></i></span>
+                      <span class="ui-file__check"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4.5 8.2 2.3 2.3 4.7-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card card--open card--row span-6">
+          <h3>Enforces strict local privacy defaults</h3>
+          <p>Every utility skips accounts, analytics and cloud paywalls so cookies, media and source files remain on your disk.</p>
+          <div class="panel" role="img" aria-label="Privacy and runtime defaults enabled in Hukam Labs desktop tools">
+            <div class="stage stage--fade-b">
+              <div class="at-right to-edge" style="--ax: 32px; --ay: 44px; --ay-sm: 24px">
+                <div class="ui ui-panel ui-toggles" data-ui="toggles" data-ui-still>
+                  <div class="ui-head">
+                    <svg class="ui-icon ui-toggles__ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.8 13 4v3.6c0 3-2.1 5.4-5 6.6-2.9-1.2-5-3.6-5-6.6V4z"/><path d="m5.8 8 1.6 1.6 3-3.2"/></svg>
+                    <div class="ui-title">Lab runtime defaults</div>
+                    <span class="ui-spacer"></span>
+                    <div class="ui-meta" data-tg-count>4 of 5 on</div>
+                  </div>
+                  <ul class="ui-toggles__list">
+                    <li class="ui-tg">
+                      <span class="ui-tg__text"><span class="ui-tg__label">Offline local execution</span><span class="ui-tg__sub">Files never leave your PC</span></span>
+                      <button class="ui-switch is-on" type="button" role="switch" aria-checked="true" aria-label="Offline local execution"><i></i></button>
+                    </li>
+                    <li class="ui-tg">
+                      <span class="ui-tg__text"><span class="ui-tg__label">Auto-setup sidecar binaries</span><span class="ui-tg__sub">Installs yt-dlp and FFmpeg</span></span>
+                      <button class="ui-switch is-on" type="button" role="switch" aria-checked="true" aria-label="Auto-setup sidecar binaries"><i></i></button>
+                    </li>
+                    <li class="ui-tg">
+                      <span class="ui-tg__text"><span class="ui-tg__label">Send usage telemetry</span><span class="ui-tg__sub">Disabled across all 16 tools</span></span>
+                      <button class="ui-switch" type="button" role="switch" aria-checked="false" aria-label="Send usage telemetry"><i></i></button>
+                    </li>
+                    <li class="ui-tg">
+                      <span class="ui-tg__text"><span class="ui-tg__label">Open MIT and GPL source</span><span class="ui-tg__sub">Public on github.com/hellohukam</span></span>
+                      <button class="ui-switch is-on" type="button" role="switch" aria-checked="true" aria-label="Open MIT and GPL source"><i></i></button>
+                    </li>
+                    <li class="ui-tg">
+                      <span class="ui-tg__text"><span class="ui-tg__label">Direct Windows installers</span><span class="ui-tg__sub">NSIS setup and portable EXE</span></span>
+                      <button class="ui-switch is-on" type="button" role="switch" aria-checked="true" aria-label="Direct Windows installers"><i></i></button>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCREEN 5: FAQ (calm section between visual sections, official split recipe) -->
+  <section class="section" id="faq" aria-labelledby="faq-h">
+    <div class="wrap grid">
+      <div class="span-5 stack-4">
+        <div class="section-head">
+          <h2 id="faq-h">Questions</h2>
+          <p>Hukam Labs is founded and maintained by Waleed Ahmad ("Hukam"). Every release is free, auditable and runs locally on your own hardware.</p>
+        </div>
+        <a class="link" href="https://github.com/hellohukam" target="_blank" rel="noopener noreferrer">Open GitHub profile</a>
+      </div>
+
+      <div class="span-6 start-7 faq">
+        <div class="faq__item">
+          <h3>Are all 16 Hukam Labs tools free and open source?</h3>
+          <p>Yes. Every desktop binary, AI tool and Chrome extension is published publicly under MIT or GPL licenses on github.com/hellohukam.</p>
+        </div>
+        <div class="faq__item">
+          <h3>Where do I download Hukam MP3 v2.0.0 for Windows?</h3>
+          <p>Open ytmp3.likehukam.com for the 2.97 MB Windows setup installer and the 10.47 MB standalone portable executable.</p>
+        </div>
+        <div class="faq__item">
+          <h3>Do Hukam Labs tools upload files, images or cookies?</h3>
+          <p>No. Audio conversion, 4x Vulkan upscaling, SVG cleaning, background removal and custom cookies all run locally on your Windows PC.</p>
+        </div>
+        <div class="faq__item">
+          <h3>Do Hukam Labs tools need Python or FFmpeg?</h3>
+          <p>No. Hukam MP3 downloads and configures yt-dlp and FFmpeg into AppData automatically on first launch, with a one-click updater.</p>
+        </div>
+        <div class="faq__item">
+          <h3>Can I inspect or build Hukam Labs tools from source?</h3>
+          <p>Yes. Every item in the directory links directly to its GitHub repository with build steps for Rust, Tauri, Vite or Python.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCREEN 6 & 7: MARQUEE MOMENT + FLAGSHIP VISUALS (Screen 1) + FILTERABLE 16-TOOL DIRECTORY (Screen 2) -->
+  <section class="section g2" id="projects" aria-labelledby="projects-h">
+    <div class="wrap">
+      <div class="group">
+        <div class="section-head section-head--row">
+          <div>
+            <h2 id="projects-h">Complete Hukam Labs index</h2>
+          </div>
+          <span id="projects-count" class="t-small muted">Showing 1–8 of 16 tools</span>
+        </div>
+
+        <!-- Dealt Moment: marquee-row (6 concise items so track + clone fit inside container) -->
+        <div class="mo-mq" data-moment="marquee-row" data-moment-opts='{"speed":32,"gap":32}' aria-label="Supported runtimes and open formats">
+          <ul class="mo-mq__track">
+            <li>Rust</li>
+            <li>Tauri v2</li>
+            <li>Vulkan</li>
+            <li>Chrome MV3</li>
+            <li>FFmpeg</li>
+            <li>MIT &amp; GPL</li>
+          </ul>
+        </div>
+
+        <div class="grid flag-grid">
+          <article class="card card--open card--row span-4">
+            <h3>Hukam MP3 v2.0.0</h3>
+            <p>2.97 MB Windows installer with 320 kbps MP3, bulk .txt import and client fallback.</p>
+            <a class="link" href="https://ytmp3.likehukam.com/" target="_blank" rel="noopener noreferrer">Open Hukam MP3</a>
+            <div class="panel panel--inset"><img class="frame__img" src="/assets/showcase/chapter-mp3.png" alt="Hukam MP3 v2.0.0 Windows desktop queue interface" loading="lazy"></div>
+          </article>
+
+          <article class="card card--open card--row span-4">
+            <h3>Hukam AI Upscaler Pro</h3>
+            <p>Hardware-accelerated 4x Real-ESRGAN super-resolution over Vulkan without CUDA.</p>
+            <a class="link" href="/projects/hukam-ai-upscaler/">Read Upscaler details</a>
+            <div class="panel panel--inset"><img class="frame__img" src="/assets/showcase/upscaler-upscaled.jpg" alt="4x Vulkan Real-ESRGAN upscaled output from Hukam AI Upscaler Pro" loading="lazy"></div>
+          </article>
+
+          <article class="card card--open card--row span-4">
+            <h3>Hukam Flow v6.3.1</h3>
+            <p>Manifest V3 side panel automating Google Flow queues with crash-safe recovery.</p>
+            <a class="link" href="/projects/hukam-flow/">Read Flow details</a>
+            <div class="panel panel--inset"><img class="frame__img" src="/assets/showcase/chapter-flow.png" alt="Hukam Flow v6.3.1 Chrome Manifest V3 side panel automation queue" loading="lazy"></div>
+          </article>
+        </div>
+      </div>
+
+      <div class="group">
+        <div class="idx-bar">
+          <div class="tabs idx-tabs" id="filter-pills" role="tablist" aria-label="Filter projects by category">
+            <button type="button" class="tab" role="tab" aria-selected="true" data-filter="all">All (16)</button>
+            <button type="button" class="tab" role="tab" aria-selected="false" data-filter="ai">AI &amp; Media</button>
+            <button type="button" class="tab" role="tab" aria-selected="false" data-filter="developer">Developer</button>
+            <button type="button" class="tab" role="tab" aria-selected="false" data-filter="creative">Creative</button>
+          </div>
+          <div class="idx-search-wrap">
+            <label class="idx-search-lbl" for="project-search">Search tools</label>
+            <input id="project-search" class="idx-search" type="search" placeholder="Rust, MP3, Vulkan, SVG" autocomplete="off">
+          </div>
+        </div>
+
+        <div id="projects-grid" class="idx-grid"></div>
+
+        <div class="idx-pager" id="projects-pager">
+          <span id="projects-page-info" class="t-small muted">Page 1 of 2 · 16 open-source tools</span>
+          <div class="tabs idx-pager__btns" role="tablist" aria-label="Directory pages">
+            <button type="button" class="tab" role="tab" aria-selected="true" id="pager-p1">View tools 1–8</button>
+            <button type="button" class="tab" role="tab" aria-selected="false" id="pager-p2">View tools 9–16</button>
+            <button type="button" class="tab" role="tab" aria-selected="false" id="pager-all">Show all 16 tools</button>
+          </div>
+        </div>
+      </div>
     </div>
   </section>
 </main>
 
-<!-- FOOTER: close-word + footer-columns (dealt) -->
-<footer class="footer closing" aria-labelledby="close-h">
+<!-- SCREEN 8: CLOSE-TYPE + FOOTER-STATEMENT (dealt) -->
+<footer class="footer closing footer--statement" id="contact" aria-labelledby="close-h">
   <div class="wrap">
-    <div class="closing__cta close--word">
-      <div class="section-head--split">
-        <div>
-          <h2 id="close-h">Try Hukam MP3 v2.0.0</h2>
-          <p class="t-lead">2.97 MB Windows installer · 320 kbps MP3 · Free forever.</p>
-        </div>
-        <a class="btn btn--primary" href="https://ytmp3.likehukam.com/" target="_blank" rel="noopener noreferrer">Open Hukam MP3<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+    <div class="closing__cta close--type">
+      <div class="section-head">
+        <h2 id="close-h">Download open desktop software</h2>
+        <p>Sixteen local-first Windows apps and browser tools. Free under MIT and GPL.</p>
       </div>
-      <p class="close__word" aria-hidden="true">Hukam Labs</p>
+      <a class="btn btn--primary btn--xl btn--wide" href="#projects">Explore all 16 tools<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
     </div>
 
     <div class="closing__links">
       <div class="grid">
-        <div class="span-6 stack-5">
+        <div class="span-4 stack-4">
           <a class="nav__logo" href="#top">
             <img class="brand-svg" src="/favicon.svg" alt="" width="26" height="26">
             <span>Hukam Labs</span>
           </a>
-          <p class="footer__lede">Independent open-source software lab building local-first AI, desktop and creative tools for Windows and the web.</p>
+          <p class="footer__lede">Local-first open-source software for Windows and the web.</p>
         </div>
-        <div class="span-3 start-7 footer__col">
-          <h4>Flagship tools</h4>
+        <div class="span-2 footer__col">
+          <h3>Tools</h3>
           <ul>
-            <li><a href="https://ytmp3.likehukam.com/" target="_blank" rel="noopener noreferrer">Hukam MP3 (ytmp3.likehukam.com)</a></li>
-            <li><a href="/projects/hukam-ai-upscaler/">Hukam AI Upscaler Pro</a></li>
+            <li><a href="https://ytmp3.likehukam.com/" target="_blank" rel="noopener noreferrer">Hukam MP3 v2.0</a></li>
+            <li><a href="/projects/hukam-ai-upscaler/">AI Upscaler Pro</a></li>
             <li><a href="/projects/hukam-flow/">Hukam Flow</a></li>
-            <li><a href="/projects/svg-magic-cleaner/">SVG Magic Cleaner</a></li>
+            <li><a href="/projects/svg-magic-cleaner/">SVG Cleaner</a></li>
           </ul>
         </div>
-        <div class="span-3 footer__col">
-          <h4>Hukam Labs</h4>
+        <div class="span-2 footer__col">
+          <h3>Workbench</h3>
           <ul>
-            <li><a href="https://github.com/hellohukam" target="_blank" rel="noopener noreferrer">GitHub organization</a></li>
+            <li><a href="#workbench">Release view</a></li>
+            <li><a href="#capabilities">Capabilities</a></li>
+            <li><a href="#projects">All 16 tools</a></li>
+            <li><a href="#faq">Questions</a></li>
+          </ul>
+        </div>
+        <div class="span-2 footer__col">
+          <h3>More apps</h3>
+          <ul>
+            <li><a href="/projects/birefnet-bg-remover/">BiRefNet BG</a></li>
+            <li><a href="/projects/vector-craft-studio/">Vector Craft</a></li>
+            <li><a href="/projects/ai-image-forensic-repair/">Forensic Repair</a></li>
+            <li><a href="/projects/batch-svg-sanitizer/">Batch SVG</a></li>
+          </ul>
+        </div>
+        <div class="span-2 footer__col">
+          <h3>Hukam Labs</h3>
+          <ul>
+            <li><a href="https://github.com/hellohukam" target="_blank" rel="noopener noreferrer">GitHub profile</a></li>
             <li><a href="https://github.com/hellohukam/hukam-labs" target="_blank" rel="noopener noreferrer">Website source</a></li>
             <li><a href="https://likehukam.com/" target="_blank" rel="noopener noreferrer">Waleed Ahmad</a></li>
           </ul>
@@ -552,10 +798,11 @@
   </div>
 </footer>
 
-<!-- tasteskill Core Scripts + Project Index Module -->
+<!-- tasteskill Core Scripts + Diagrams + Directory Module -->
 <script type="module" src="/taste/system.js"></script>
 <script type="module" src="/taste/motion/motion.js"></script>
 <script type="module" src="/taste/layout/layout.js"></script>
+<script type="module" src="/taste/diagrams/mount.js"></script>
 <script type="module" src="/src/home.js"></script>
 </body>
 </html>
