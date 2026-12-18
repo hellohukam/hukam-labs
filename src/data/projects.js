@@ -537,6 +537,7 @@ export const PROJECTS = [
     accentColor: "#10b981",
     license: "MIT",
     githubUrl: "https://github.com/hellohukam/yt-audio-extractor-gui",
+    websiteUrl: "https://ytmp3.likehukam.com/",
     releaseUrl: "https://github.com/hellohukam/yt-audio-extractor-gui/releases/download/v2.0.0/HukamYTMP3Downloader.exe",
     directExeUrl: "https://github.com/hellohukam/yt-audio-extractor-gui/releases/download/v2.0.0/HukamYTMP3Downloader.exe",
     setupUrl: "https://github.com/hellohukam/yt-audio-extractor-gui/releases/download/v2.0.0/HukamYTMP3Downloader-Setup-v2.0.0.exe",
