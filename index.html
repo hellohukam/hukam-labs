@@ -1,40 +1,56 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Hukam Labs — Useful software. Open by default.</title>
-  
-  <!-- Technical SEO & Discovery -->
-  <meta name="description" content="Hukam Labs is an independent open-source technology lab building practical AI, creative, developer, and automation tools — freely available under permissive licenses.">
-  <meta name="keywords" content="Hukam Labs, open source, AI tools, developer tools, browser automation, Hukam Flow, image upscaler, Real-ESRGAN Vulkan, SVG cleaner, Waleed Ahmad">
-  <meta name="author" content="Waleed Ahmad">
-  <link rel="canonical" href="https://labs.likehukam.com/">
-  <link rel="alternate" type="text/markdown" href="/llms.txt" title="LLM Overview Specification">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Hukam Labs — Practical Open-Source Software for Windows &amp; Web</title>
+  <meta name="description" content="Hukam Labs is an independent open-source software lab by Waleed Ahmad building local-first AI tools, Windows desktop apps, and browser extensions under MIT and GPL licenses." />
+  <meta name="keywords" content="Hukam Labs, open source software, Hukam MP3, Hukam Flow, Hukam AI Upscaler, SVG Magic Cleaner, Windows desktop apps, local AI tools, Waleed Ahmad" />
+  <meta name="author" content="Waleed Ahmad" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <link rel="canonical" href="https://labs.likehukam.com/" />
+  <link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml" />
+  <link rel="alternate" type="text/plain" href="/llms.txt" title="LLM Plain Text Summary" />
 
-  <!-- Open Graph -->
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://labs.likehukam.com/">
-  <meta property="og:title" content="Hukam Labs — Useful software. Open by default.">
-  <meta property="og:description" content="Independent open-source lab building practical AI, creative, developer, and automation tools.">
-  <meta property="og:image" content="/assets/showcase/upscaler-upscaled.jpg">
+  <!-- Custom Favicons & Manifest -->
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="/favicon.ico" sizes="48x48" />
+  <link rel="icon" href="/favicon-32x32.png" type="image/png" sizes="32x32" />
+  <link rel="icon" href="/favicon-16x16.png" type="image/png" sizes="16x16" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <meta name="theme-color" content="#ffffff" />
 
-  <!-- Twitter Card -->
-  <meta property="twitter:card" content="summary_large_image">
-  <meta property="twitter:url" content="https://labs.likehukam.com/">
-  <meta property="twitter:title" content="Hukam Labs — Useful software. Open by default.">
-  <meta property="twitter:description" content="Independent open-source lab building practical AI, creative, developer, and automation tools.">
-  <meta property="twitter:image" content="/assets/showcase/upscaler-upscaled.jpg">
+  <!-- Open Graph (WhatsApp, LinkedIn, Discord, Telegram, Facebook) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:site_name" content="Hukam Labs" />
+  <meta property="og:url" content="https://labs.likehukam.com/" />
+  <meta property="og:title" content="Hukam Labs — Practical Open-Source Software for Windows & Web" />
+  <meta property="og:description" content="16 open-source desktop utilities, local AI tools, and Chrome extensions built by Waleed Ahmad. Free to download, zero telemetry, MIT & GPL licensed." />
+  <meta property="og:image" content="https://labs.likehukam.com/og-image.png" />
+  <meta property="og:image:secure_url" content="https://labs.likehukam.com/og-image.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Hukam Labs — Practical software. Open by default." />
 
-  <!-- Favicon -->
-  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <!-- Twitter / X Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:url" content="https://labs.likehukam.com/" />
+  <meta name="twitter:title" content="Hukam Labs — Practical Open-Source Software for Windows & Web" />
+  <meta name="twitter:description" content="16 open-source desktop apps, local AI tools, and browser extensions. Zero telemetry, MIT & GPL licensed." />
+  <meta name="twitter:image" content="https://labs.likehukam.com/og-image.png" />
+  <meta name="twitter:image:alt" content="Hukam Labs — Practical software. Open by default." />
 
-  <!-- Light / White Design System Stylesheets -->
-  <link rel="stylesheet" href="/src/styles/design-system.css">
-  <link rel="stylesheet" href="/src/styles/editorial.css">
-  <link rel="stylesheet" href="/src/styles/responsive.css">
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
 
-  <!-- JSON-LD Structured Data -->
+  <link rel="stylesheet" href="/src/styles/labs-home.css" />
+
+  <!-- Structured Data JSON-LD -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -43,820 +59,305 @@
         "@type": "Organization",
         "name": "Hukam Labs",
         "url": "https://labs.likehukam.com/",
-        "logo": "https://labs.likehukam.com/favicon.svg",
+        "logo": "https://labs.likehukam.com/icon-512.png",
         "founder": {
           "@type": "Person",
           "name": "Waleed Ahmad",
-          "url": "https://likehukam.com"
+          "alternateName": "Hukam",
+          "url": "https://likehukam.com/"
         },
-        "description": "An independent open-source technology lab building practical AI, creative, developer, and automation tools."
+        "sameAs": [
+          "https://github.com/hellohukam",
+          "https://likehukam.com/",
+          "https://ytmp3.likehukam.com/"
+        ],
+        "description": "Independent open-source software lab building local-first AI tools, Windows desktop utilities, and browser extensions."
       },
       {
         "@type": "WebSite",
         "name": "Hukam Labs",
         "url": "https://labs.likehukam.com/",
-        "potentialAction": {
-          "@type": "SearchAction",
-          "target": "https://labs.likehukam.com/#projects?q={search_term_string}",
-          "query-input": "required name=search_term_string"
-        }
+        "publisher": { "@type": "Organization", "name": "Hukam Labs" }
       }
     ]
   }
   </script>
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-  <!-- 1. NAVIGATION -->
-  <header class="site-header">
-    <div class="container nav-wrapper">
-      <a href="/" class="lab-wordmark" aria-label="Hukam Labs Home">
-        <div class="lab-glyph">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
-            <line x1="12" y1="2" x2="12" y2="22"></line>
-            <line x1="2" y1="12" x2="22" y2="12"></line>
-            <circle cx="12" cy="12" r="3"></circle>
-          </svg>
-        </div>
-        <div class="lab-title-text">
-          <strong>Hukam Labs</strong>
-          <span>OSS Studio</span>
-        </div>
+  <!-- Sticky Crisp White Header -->
+  <header class="header">
+    <div class="container header__inner">
+      <a href="/" class="brand-lockup" aria-label="Hukam Labs Home">
+        <svg class="brand-mark" width="34" height="34" viewBox="0 0 128 128" fill="none" aria-hidden="true">
+          <rect width="128" height="128" rx="32" fill="#111318"/>
+          <rect x="30" y="30" width="16" height="68" rx="8" fill="#FFFFFF"/>
+          <rect x="82" y="30" width="16" height="68" rx="8" fill="#FFFFFF"/>
+          <rect x="46" y="56" width="36" height="16" rx="8" fill="#10B981"/>
+          <circle cx="64" cy="36" r="7" fill="#34D399"/>
+        </svg>
+        <span class="brand-wordmark">
+          <span class="brand-wordmark__main">Hukam</span>
+          <span class="brand-wordmark__tag">LABS</span>
+        </span>
       </a>
 
-      <nav>
-        <ul class="nav-links" id="nav-links">
-          <li><a href="#flagship" class="nav-item-link">Featured Tools</a></li>
-          <li><a href="#projects" class="nav-item-link">Explore Lab</a></li>
-          <li><a href="#the-lab" class="nav-item-link">Inside the Lab</a></li>
-          <li><a href="#philosophy" class="nav-item-link">Principles</a></li>
-          <li><a href="#founder" class="nav-item-link">Founder</a></li>
-          <li><a href="/llms.txt" class="nav-item-link font-mono" style="font-size: 0.8rem; color: var(--accent-brand);" title="Machine-readable specification for LLMs">llms.txt</a></li>
-          <li class="mobile-actions">
-            <a href="https://github.com/hellohukam" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
-              GitHub Profile
-            </a>
-          </li>
-        </ul>
+      <nav class="nav" id="main-nav" aria-label="Primary">
+        <a href="#flagship">Flagship</a>
+        <a href="#projects">All Tools</a>
+        <a href="#principles">Principles</a>
+        <a href="#founder">Founder</a>
+        <a href="https://ytmp3.likehukam.com/" target="_blank" rel="noopener noreferrer" class="nav__highlight">Hukam MP3 ↗</a>
       </nav>
 
-      <div class="nav-actions">
-        <a href="https://github.com/hellohukam" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" style="font-size: 0.82rem; padding: 6px 14px;">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+      <div class="header__actions">
+        <a href="https://github.com/hellohukam" target="_blank" rel="noopener noreferrer" class="btn btn--secondary btn--sm">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
             <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
           </svg>
           <span>GitHub</span>
         </a>
-        <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle Navigation">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <line x1="3" y1="12" x2="21" y2="12"></line>
-            <line x1="3" y1="6" x2="21" y2="6"></line>
-            <line x1="3" y1="18" x2="21" y2="18"></line>
+        <a href="#projects" class="btn btn--primary btn--sm">Explore Tools</a>
+        <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-label="Toggle menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <line x1="3" y1="7" x2="21" y2="7"/>
+            <line x1="3" y1="12" x2="21" y2="12"/>
+            <line x1="3" y1="17" x2="21" y2="17"/>
           </svg>
         </button>
       </div>
     </div>
   </header>
 
-  <main>
-    <!-- 2. HERO SECTION WITH INTERACTIVE CANVAS -->
-    <section class="hero-section">
-      <canvas id="hero-interactive-canvas"></canvas>
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero__copy">
+          <div class="hero__pill">
+            <span class="dot-live" aria-hidden="true"></span>
+            <span>Independent Open-Source Software Lab · 16 Published Tools</span>
+          </div>
 
-      <div class="container hero-content">
-        <div class="hero-pill-tag">
-          <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
-            <circle cx="12" cy="12" r="10"></circle>
-          </svg>
-          <span>Independent Technology Lab &middot; Open-Source Tools</span>
+          <h1 class="hero__title">
+            Practical software.<br />
+            <span class="hero__title-accent">Open by default.</span>
+          </h1>
+
+          <p class="hero__lead">
+            Hukam Labs builds fast Windows desktop utilities, local AI media tools, and browser extensions. Free to download, zero telemetry, and full source code on GitHub under MIT and GPL licenses.
+          </p>
+
+          <div class="hero__cta">
+            <a href="#projects" class="btn btn--primary btn--lg">Explore all 16 tools</a>
+            <a href="https://ytmp3.likehukam.com/" target="_blank" rel="noopener noreferrer" class="btn btn--secondary btn--lg">
+              <span>Try Hukam MP3 v2.0.0 ↗</span>
+            </a>
+          </div>
+
+          <dl class="hero__stats">
+            <div><dt>Open-Source Tools</dt><dd>16</dd></div>
+            <div><dt>Execution Model</dt><dd>Local-First</dd></div>
+            <div><dt>Telemetry &amp; Paywalls</dt><dd>0 KB</dd></div>
+            <div><dt>Licenses</dt><dd>MIT &amp; GPL</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- Flagship Releases -->
+    <section id="flagship" class="section section--paper">
+      <div class="container">
+        <div class="section__head">
+          <h2>Flagship releases.</h2>
+          <p>Four active desktop and browser tools ready to download and use today.</p>
         </div>
 
-        <h1 class="hero-main-title">
-          Useful software.<br>Open by default.
-        </h1>
+        <div class="flagship-grid">
+          <article class="flagship-card flagship-card--featured">
+            <div class="flagship-card__top">
+              <span class="chip chip--emerald">New · v2.0.0</span>
+              <span class="mono-meta">Rust + Tauri v2 · 2.97 MB</span>
+            </div>
+            <h3>Hukam MP3 Downloader Pro</h3>
+            <p>Download single YouTube links or bulk <code>.txt</code> lists as 320 kbps MP3s with album art, multi-client fallback, private local cookies, and one-click yt-dlp updates.</p>
+            <div class="flagship-card__actions">
+              <a href="https://ytmp3.likehukam.com/" target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--sm">Official Website ↗</a>
+              <a href="https://ytmp3.likehukam.com/downloads/HukamYTMP3Downloader-Setup-v2.0.0.exe" download class="btn btn--secondary btn--sm">Download Setup</a>
+            </div>
+          </article>
 
-        <p class="hero-lead-text">
-          Hukam Labs is an independent open-source lab building practical AI, creative, developer, and automation tools.
-        </p>
+          <article class="flagship-card">
+            <div class="flagship-card__top">
+              <span class="chip">Windows x64</span>
+              <span class="mono-meta">Vulkan NCNN · v1.0.0</span>
+            </div>
+            <h3>Hukam AI Upscaler Pro</h3>
+            <p>Hardware-accelerated 4x Real-ESRGAN super-resolution across NVIDIA, AMD, and Intel GPUs without CUDA setup. Bundles neural weights in one portable executable.</p>
+            <div class="flagship-card__actions">
+              <a href="https://github.com/hellohukam/hukam-ai-upscaler/releases/download/v1.0.0/HukamUpscaler.exe" download class="btn btn--primary btn--sm">Download .exe</a>
+              <a href="/projects/hukam-ai-upscaler/" class="btn btn--secondary btn--sm">View Details</a>
+            </div>
+          </article>
 
-        <p class="hero-sub-text">
-          We engineer standalone desktop applications, browser extensions, and local AI pipelines to solve actual production bottlenecks — freely available without forced subscriptions, cloud telemetry, or artificial paywalls.
-        </p>
+          <article class="flagship-card">
+            <div class="flagship-card__top">
+              <span class="chip">Chrome MV3</span>
+              <span class="mono-meta">Automation · v6.3.1</span>
+            </div>
+            <h3>Hukam Flow</h3>
+            <p>Browser automation suite for Google Flow image and video workflows with queue scheduling, auto-downloads, and crash-safe state persistence.</p>
+            <div class="flagship-card__actions">
+              <a href="/projects/hukam-flow/" class="btn btn--primary btn--sm">Explore Tool</a>
+              <a href="https://github.com/hellohukam/hukam-flow" target="_blank" rel="noopener noreferrer" class="btn btn--secondary btn--sm">GitHub ↗</a>
+            </div>
+          </article>
 
-        <div class="hero-actions-row">
-          <a href="#flagship" class="btn btn-primary">
-            <span>Explore Projects</span>
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"></polyline></svg>
-          </a>
-          <a href="https://github.com/hellohukam" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-              <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
+          <article class="flagship-card">
+            <div class="flagship-card__top">
+              <span class="chip">WebGPU AI</span>
+              <span class="mono-meta">In-Browser · v1.0.0</span>
+            </div>
+            <h3>SVG Magic Cleaner</h3>
+            <p>Private, in-browser AI background removal and raster-to-SVG vectorization powered by WebGPU. Zero server uploads.</p>
+            <div class="flagship-card__actions">
+              <a href="/projects/svg-magic-cleaner/" class="btn btn--primary btn--sm">Explore Tool</a>
+              <a href="https://github.com/hellohukam/svg-magic-cleaner" target="_blank" rel="noopener noreferrer" class="btn btn--secondary btn--sm">GitHub ↗</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Complete Open-Source Index -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section__head section__head--left">
+          <div>
+            <h2>Complete open-source index.</h2>
+            <p>Filter by category or search across all 16 repositories.</p>
+          </div>
+          <span id="projects-count" class="mono-meta">Showing 16 tools</span>
+        </div>
+
+        <div class="filter-bar">
+          <div class="filter-pills" id="filter-pills" role="tablist" aria-label="Filter projects by category">
+            <button type="button" class="filter-pill active" data-filter="all">All Tools</button>
+            <button type="button" class="filter-pill" data-filter="ai">AI &amp; Media</button>
+            <button type="button" class="filter-pill" data-filter="developer">Developer &amp; Automation</button>
+            <button type="button" class="filter-pill" data-filter="creative">Creative Utilities</button>
+          </div>
+
+          <label class="search-wrap" for="project-search">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
             </svg>
-            <span>GitHub Profile</span>
-          </a>
-          <a href="/llms.txt" class="btn btn-ghost font-mono" style="font-size: 0.82rem;">
-            <span>/llms.txt ↗</span>
-          </a>
+            <input id="project-search" type="search" placeholder="Search tools, Python, Rust, SVG..." autocomplete="off" />
+          </label>
         </div>
 
-        <div class="hero-stats-strip">
-          <div class="stat-chip">
-            <span class="stat-chip-val">16</span>
-            <span class="stat-chip-label">Open-Source Tools</span>
+        <div id="projects-grid" class="projects-grid"></div>
+      </div>
+    </section>
+
+    <!-- Engineering Principles -->
+    <section id="principles" class="section section--paper">
+      <div class="container">
+        <div class="section__head">
+          <h2>How we build software.</h2>
+          <p>Four rules shared across every tool shipped from Hukam Labs.</p>
+        </div>
+
+        <div class="principles-grid">
+          <div class="principle-card">
+            <span class="step-num">01</span>
+            <h3>Local execution first</h3>
+            <p>Your images, audio files, cookies, and prompts stay on your own computer. No cloud queues or account walls.</p>
           </div>
-          <div class="stat-chip">
-            <span class="stat-chip-val">Local-First</span>
-            <span class="stat-chip-label">On-Device Inference</span>
+          <div class="principle-card">
+            <span class="step-num">02</span>
+            <h3>Zero telemetry or ads</h3>
+            <p>No tracking beacons, no pop-up ads, and no subscription nags hidden inside desktop utilities.</p>
           </div>
-          <div class="stat-chip">
-            <span class="stat-chip-val">0 KB</span>
-            <span class="stat-chip-label">Telemetry or Paywalls</span>
+          <div class="principle-card">
+            <span class="step-num">03</span>
+            <h3>Small, self-contained builds</h3>
+            <p>Pre-built Windows installers and portable executables that handle dependencies automatically without manual setup.</p>
           </div>
-          <div class="stat-chip">
-            <span class="stat-chip-val">Permissive</span>
-            <span class="stat-chip-label">MIT &amp; GPL Licensed</span>
+          <div class="principle-card">
+            <span class="step-num">04</span>
+            <h3>Permissive open source</h3>
+            <p>Every repository ships with readable source code under MIT or GPL licenses so anyone can inspect or fork it.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 3. EDITORIAL STATEMENT TRANSITION -->
-    <section class="transition-statement-section">
+    <!-- Founder -->
+    <section id="founder" class="section">
       <div class="container">
-        <h2 class="statement-title">A collection of things I've built.</h2>
-        <p class="statement-desc">
-          Every utility in this lab began as an answer to a real production constraint — and was rebuilt into clean, documented open-source software for the community.
-        </p>
-      </div>
-    </section>
-
-    <!-- 4. FLAGSHIP EDITORIAL SHOWCASES -->
-    <section class="section-wrapper" id="flagship" style="padding-top: 20px;">
-      <div class="container">
-        <div class="flagship-editorial-list">
-
-          <!-- Showcase 1: Hukam Flow -->
-          <article class="showcase-row">
-            <div class="showcase-text-col">
-              <div class="showcase-eyebrow">
-                <span class="badge-tag" style="background: rgba(5, 150, 105, 0.08); border-color: rgba(5, 150, 105, 0.25); color: #059669;">Flagship Extension</span>
-                <span class="status-indicator active">Active &middot; v6.3.1</span>
-                <span class="badge-tag">Chromium MV3</span>
-              </div>
-
-              <h3 class="project-title-large">
-                <a href="/projects/hukam-flow/" style="color: inherit; text-decoration: none;">Hukam Flow</a>
-              </h3>
-
-              <p class="showcase-pitch">
-                Production-ready Chrome Manifest V3 workflow automation tool for Google Flow (flow.google.com). Features a dedicated dockable Side Panel, MAIN-world page hooks for Angular trusted events, real-time API response interception, and prompt-indexed auto-downloading.
-              </p>
-
-              <div class="problem-callout">
-                <strong>The Real Problem Solved</strong>
-                <p>
-                  Automating prompt batches on Google Flow fails because Angular cancels synthetic DOM events, network timeouts break long runs, and manual downloads lose prompt associations.
-                </p>
-              </div>
-
-              <ul class="feature-bullet-list">
-                <li>
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                  <span>Dedicated Chrome Side Panel UI (<code>Alt + Shift + F</code>)</span>
-                </li>
-                <li>
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                  <span>MAIN-world Angular event synthesis hook bypassing form validation barriers</span>
-                </li>
-                <li>
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                  <span>Real-time interception of internal Google Flow <code>batchexecute</code> network APIs</span>
-                </li>
-                <li>
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                  <span>Smart Auto Mode: Auto-run, wait, auto-download, with prompt-indexed file naming</span>
-                </li>
-              </ul>
-
-              <div class="tech-tag-row">
-                <span class="tech-tag-chip">Chrome MV3</span>
-                <span class="tech-tag-chip">Side Panel API</span>
-                <span class="tech-tag-chip">Angular Hooks</span>
-                <span class="tech-tag-chip">Web Request</span>
-                <span class="tech-tag-chip">Zero Telemetry</span>
-              </div>
-
-              <div class="showcase-cta-group">
-                <a href="/projects/hukam-flow/" class="btn btn-primary">
-                  <span>Project Details &rarr;</span>
-                </a>
-                <a href="https://github.com/hellohukam/hukam-flow" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
-                  <span>Repository</span>
-                </a>
-                <a href="https://github.com/hellohukam/hukam-flow/releases" target="_blank" rel="noopener noreferrer" class="btn btn-ghost font-mono" style="font-size: 0.8rem;">
-                  <span>Releases ↗</span>
-                </a>
-              </div>
-            </div>
-
-            <!-- Live Simulator Col -->
-            <div class="showcase-demo-col">
-              <div class="flow-simulator-box" id="flow-simulator">
-                <div class="simulator-top-bar">
-                  <span style="font-size: 0.82rem; font-weight: 700; color: var(--text-pure); font-family: var(--font-mono); text-transform: uppercase;">Side Panel Queue Runner</span>
-                  <span class="status-indicator active" style="font-size: 0.72rem;">Tab #241 Active</span>
-                </div>
-
-                <div class="queue-items-container">
-                  <div class="queue-step-item" id="flow-step-1">
-                    <span class="step-label">
-                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
-                      <span>MAIN-world Angular Hook</span>
-                    </span>
-                    <span class="step-state waiting" id="flow-state-1">WAITING</span>
-                  </div>
-
-                  <div class="queue-step-item" id="flow-step-2">
-                    <span class="step-label">
-                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
-                      <span>Synthetic Prompt Dispatch</span>
-                    </span>
-                    <span class="step-state waiting" id="flow-state-2">WAITING</span>
-                  </div>
-
-                  <div class="queue-step-item" id="flow-step-3">
-                    <span class="step-label">
-                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="12" x2="2" y2="12"></line><path d="M5.45 5.11L2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z"></path></svg>
-                      <span>batchexecute Interception</span>
-                    </span>
-                    <span class="step-state waiting" id="flow-state-3">WAITING</span>
-                  </div>
-
-                  <div class="queue-step-item" id="flow-step-4">
-                    <span class="step-label">
-                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
-                      <span>Prompt-Indexed AutoDownload</span>
-                    </span>
-                    <span class="step-state waiting" id="flow-state-4">WAITING</span>
-                  </div>
-                </div>
-
-                <div class="sim-terminal-screen" id="flow-sim-terminal">
-                  <span class="terminal-comment">// Idle. Click "Run Batch Demo" to simulate Chrome Side Panel queue.</span>
-                </div>
-
-                <div class="simulator-actions-row">
-                  <button id="flow-sim-run" class="btn btn-primary" style="font-size: 0.8rem; padding: 6px 14px;">
-                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
-                    <span>Run Batch Demo</span>
-                  </button>
-                  <button id="flow-sim-reset" class="btn btn-ghost" style="font-size: 0.78rem;">
-                    Reset
-                  </button>
-                </div>
-              </div>
-            </div>
-          </article>
-
-          <!-- Showcase 2: Hukam AI Upscaler Pro (Reversed layout) -->
-          <article class="showcase-row reversed">
-            <!-- Text Col -->
-            <div class="showcase-text-col">
-              <div class="showcase-eyebrow">
-                <span class="badge-tag" style="background: rgba(245, 158, 11, 0.08); border-color: rgba(245, 158, 11, 0.25); color: #d97706;">Standalone Executable</span>
-                <span class="status-indicator active">Active &middot; v1.0.0</span>
-                <span class="badge-tag">Vulkan NCNN</span>
-              </div>
-
-              <h3 class="project-title-large">
-                <a href="/projects/hukam-ai-upscaler/" style="color: inherit; text-decoration: none;">Hukam AI Upscaler Pro</a>
-              </h3>
-
-              <p class="showcase-pitch">
-                Hardware-accelerated Vulkan Real-ESRGAN super-resolution desktop app for Windows x64. Bundles pre-converted weights into an ultra-portable 55MB single-file executable with resume logging and tile-based memory safety.
-              </p>
-
-              <div class="problem-callout">
-                <strong>The Real Problem Solved</strong>
-                <p>
-                  Super-resolution deep learning tools usually require 4GB+ of PyTorch/CUDA libraries (locking out AMD/Intel users) or expensive cloud subscriptions that leak sensitive creative artwork.
-                </p>
-              </div>
-
-              <ul class="feature-bullet-list">
-                <li>
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                  <span>Hardware-accelerated Vulkan Real-ESRGAN running across NVIDIA, AMD, and Intel GPUs</span>
-                </li>
-                <li>
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                  <span>Standalone 55MB executable with pre-bundled neural weights</span>
-                </li>
-                <li>
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                  <span>Crash-resilient resume log surviving power cuts and batch pauses</span>
-                </li>
-                <li>
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                  <span>Low-VRAM tile splitting preventing Out-Of-Memory crashes on laptop GPUs</span>
-                </li>
-              </ul>
-
-              <div class="tech-tag-row">
-                <span class="tech-tag-chip">Real-ESRGAN</span>
-                <span class="tech-tag-chip">Vulkan NCNN</span>
-                <span class="tech-tag-chip">Python C++</span>
-                <span class="tech-tag-chip">Windows x64</span>
-                <span class="tech-tag-chip">Zero Cloud</span>
-              </div>
-
-              <div class="showcase-cta-group">
-                <a href="/projects/hukam-ai-upscaler/" class="btn btn-primary">
-                  <span>Project Details &rarr;</span>
-                </a>
-                <a href="https://github.com/hellohukam/hukam-ai-upscaler/releases/download/v1.0.0/HukamUpscaler.exe" class="btn btn-secondary">
-                  <span>Download .EXE (~55MB)</span>
-                </a>
-                <a href="https://github.com/hellohukam/hukam-ai-upscaler" target="_blank" rel="noopener noreferrer" class="btn btn-ghost font-mono" style="font-size: 0.8rem;">
-                  <span>GitHub ↗</span>
-                </a>
-              </div>
-            </div>
-
-            <!-- Draggable Slider Col -->
-            <div class="showcase-demo-col">
-              <div class="slider-demo-wrapper" id="interactive-slider" role="region" aria-label="Before and after comparison slider">
-                <img src="/assets/showcase/upscaler-original.jpg" alt="Original Uncompressed Input Crop" class="slider-layer-img">
-                <span class="slider-tag-pill right">Original (Uncompressed Crop)</span>
-
-                <img src="/assets/showcase/upscaler-upscaled.jpg" alt="Vulkan 4x Enhanced Crop" class="slider-layer-img slider-layer-after" id="slider-after-img">
-                <span class="slider-tag-pill left">Vulkan 4x Real-ESRGAN</span>
-
-                <div class="slider-splitter-line" id="slider-divider"></div>
-                <div class="slider-center-handle" id="slider-handle" aria-label="Drag slider handle">
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="15 18 9 12 15 6"></polyline></svg>
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"></polyline></svg>
-                </div>
-              </div>
-            </div>
-          </article>
-
-          <!-- Showcase 3: SVG Magic Cleaner -->
-          <article class="showcase-row">
-            <div class="showcase-text-col">
-              <div class="showcase-eyebrow">
-                <span class="badge-tag" style="background: rgba(6, 182, 212, 0.08); border-color: rgba(6, 182, 212, 0.25); color: #0891b2;">In-Browser AI</span>
-                <span class="status-indicator active">Active &middot; v1.0.0</span>
-                <span class="badge-tag">WebGPU Accelerated</span>
-              </div>
-
-              <h3 class="project-title-large">
-                <a href="/projects/svg-magic-cleaner/" style="color: inherit; text-decoration: none;">SVG Magic Cleaner</a>
-              </h3>
-
-              <p class="showcase-pitch">
-                100% private, browser-based AI background remover and raster-to-SVG vectorizer using Hugging Face Transformers.js and WebGPU. Executes <code>briaai/RMBG-1.4</code> locally with zero cloud uploads.
-              </p>
-
-              <div class="problem-callout">
-                <strong>The Real Problem Solved</strong>
-                <p>
-                  Graphic designers frequently need transparent cutouts and vectorized logos, but existing tools upload client files to remote servers or bill recurring per-image credits.
-                </p>
-              </div>
-
-              <ul class="feature-bullet-list">
-                <li>
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                  <span>In-browser local inference via WebGPU using <code>briaai/RMBG-1.4</code></span>
-                </li>
-                <li>
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                  <span>Automated raster contour tracing into pure SVG Bezier paths</span>
-                </li>
-                <li>
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                  <span>100% client-side privacy: zero images sent over the network</span>
-                </li>
-              </ul>
-
-              <div class="tech-tag-row">
-                <span class="tech-tag-chip">React 18</span>
-                <span class="tech-tag-chip">TypeScript</span>
-                <span class="tech-tag-chip">WebGPU</span>
-                <span class="tech-tag-chip">Transformers.js</span>
-                <span class="tech-tag-chip">SVG Tracer</span>
-              </div>
-
-              <div class="showcase-cta-group">
-                <a href="/projects/svg-magic-cleaner/" class="btn btn-primary">
-                  <span>Project Details &rarr;</span>
-                </a>
-                <a href="https://github.com/hellohukam/svg-magic-cleaner" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
-                  <span>Repository</span>
-                </a>
-              </div>
-            </div>
-
-            <!-- Vector / Raster Interactive Toggle Col -->
-            <div class="showcase-demo-col">
-              <div class="vector-toggle-box" id="vector-toggle-box">
-                <div class="vector-toggle-bar">
-                  <span id="vector-mode-status" style="font-size: 0.78rem; font-family: var(--font-mono); color: var(--text-muted);">Raster Mode &middot; Transparent PNG</span>
-                  <div class="vector-toggle-group">
-                    <button id="toggle-raster-mode" class="vector-mode-btn active">Raster PNG</button>
-                    <button id="toggle-vector-mode" class="vector-mode-btn">Vector Paths</button>
-                  </div>
-                </div>
-
-                <div class="canvas-preview-board">
-                  <svg id="vector-preview-graphic" class="preview-graphic-svg mode-raster" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <circle cx="50" cy="50" r="42" fill="#0891b2" fill-opacity="0.12" stroke="#0891b2" stroke-width="2"></circle>
-                    <polygon points="50,18 61,38 84,42 67,59 71,82 50,71 29,82 33,59 16,42 39,38" fill="#0891b2" stroke="#0e7490" stroke-width="2"></polygon>
-                    <circle cx="50" cy="18" r="3" fill="#ffffff" stroke="#0891b2" stroke-width="1.5"></circle>
-                    <circle cx="84" cy="42" r="3" fill="#ffffff" stroke="#0891b2" stroke-width="1.5"></circle>
-                    <circle cx="71" cy="82" r="3" fill="#ffffff" stroke="#0891b2" stroke-width="1.5"></circle>
-                    <circle cx="29" cy="82" r="3" fill="#ffffff" stroke="#0891b2" stroke-width="1.5"></circle>
-                    <circle cx="16" cy="42" r="3" fill="#ffffff" stroke="#0891b2" stroke-width="1.5"></circle>
-                  </svg>
-                </div>
-
-                <div style="display: flex; align-items: center; justify-content: space-between; font-size: 0.76rem; color: var(--text-muted); font-family: var(--font-mono);">
-                  <span>Execution: Local WebGPU</span>
-                  <span>42 Bezier Curves</span>
-                  <span style="color: var(--accent-emerald);">0 KB Cloud</span>
-                </div>
-              </div>
-            </div>
-          </article>
-
-          <!-- Showcase 4: AI Image Forensic Repair (Reversed layout) -->
-          <article class="showcase-row reversed">
-            <!-- Text Col -->
-            <div class="showcase-text-col">
-              <div class="showcase-eyebrow">
-                <span class="badge-tag" style="background: rgba(225, 29, 72, 0.08); border-color: rgba(225, 29, 72, 0.25); color: #e11d48;">Binary Forensics</span>
-                <span class="status-indicator active">Active &middot; v1.1.0</span>
-                <span class="badge-tag">Lossless Reconstruction</span>
-              </div>
-
-              <h3 class="project-title-large">
-                <a href="/projects/ai-image-forensic-repair/" style="color: inherit; text-decoration: none;">AI Image Forensic Repair</a>
-              </h3>
-
-              <p class="showcase-pitch">
-                Lossless pixel buffer reconstruction utility solving the infamous Adobe Illustrator <em>"File format cannot be placed"</em> error on AI images (Midjourney, ComfyUI, DALL-E) by rebuilding corrupt container headers.
-              </p>
-
-              <div class="problem-callout">
-                <strong>The Real Problem Solved</strong>
-                <p>
-                  Generative AI engines frequently generate non-standard PNGs with truncated chunks or unsynchronized markers that cause professional Adobe vector software to fail to import.
-                </p>
-              </div>
-
-              <ul class="feature-bullet-list">
-                <li>
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                  <span>Synthesizes valid ISO standard PNG signatures and mandatory IHDR chunks</span>
-                </li>
-                <li>
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                  <span>100% lossless: preserves original RGB/RGBA raster buffer without recompression</span>
-                </li>
-                <li>
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                  <span>Batch directory processing with automatic unplaced file recovery</span>
-                </li>
-              </ul>
-
-              <div class="tech-tag-row">
-                <span class="tech-tag-chip">Python</span>
-                <span class="tech-tag-chip">Pillow</span>
-                <span class="tech-tag-chip">Binary Struct</span>
-                <span class="tech-tag-chip">PNG Specifications</span>
-                <span class="tech-tag-chip">Standalone .EXE</span>
-              </div>
-
-              <div class="showcase-cta-group">
-                <a href="/projects/ai-image-forensic-repair/" class="btn btn-primary">
-                  <span>Project Details &rarr;</span>
-                </a>
-                <a href="https://github.com/hellohukam/ai-image-forensic-repair" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
-                  <span>Repository</span>
-                </a>
-              </div>
-            </div>
-
-            <!-- Binary Inspector Col -->
-            <div class="showcase-demo-col">
-              <div class="binary-repair-box" id="binary-repair-box">
-                <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px;">
-                  <span style="font-size: 0.82rem; font-weight: 700; color: var(--text-pure); font-family: var(--font-mono); text-transform: uppercase;">Binary Header Inspector</span>
-                  <span class="badge-tag" style="font-size: 0.7rem;">PNG Container</span>
-                </div>
-
-                <div class="forensic-status error" id="forensic-status-line">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
-                  <span>Error: Adobe Illustrator throws "File format cannot be placed"</span>
-                </div>
-
-                <div class="hex-stream-preview" id="forensic-hex-display"><span style="color: var(--accent-rose); font-weight: 700;">00 00 00 00 00 00 00 00</span>  <span style="color: var(--text-muted);">&middot; NULL Padding / Missing Magic Signature</span>
-49 48 44 52 00 00 00 00  <span style="color: var(--accent-rose);">&middot; Truncated IHDR chunk descriptor</span>
-?? ?? ?? ?? ?? ?? ?? ??  <span style="color: var(--accent-rose);">&middot; Unsynchronized pixel buffer markers</span>
-00 00 00 00 00 00 00 00  <span style="color: var(--text-muted);">&middot; Missing pHYs / Corrupted color profile</span></div>
-
-                <div style="display: flex; align-items: center; justify-content: space-between;">
-                  <button id="forensic-run-repair" class="btn btn-primary" style="font-size: 0.8rem; padding: 6px 14px;">
-                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                    <span>Run Lossless Forensic Repair</span>
-                  </button>
-                  <span style="font-size: 0.74rem; font-family: var(--font-mono); color: var(--text-muted);">ISO/IEC 15948</span>
-                </div>
-              </div>
-            </div>
-          </article>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- 5. GOOGLE LABS-STYLE "EXPLORE THE LAB" CATALOG -->
-    <section class="lab-catalog-section" id="projects">
-      <div class="container">
-        <div class="catalog-header-bar">
-          <div>
-            <span class="badge-tag" style="margin-bottom: 8px;">Explore The Lab</span>
-            <h2 class="project-title-large" style="margin-bottom: 6px;">The Complete Open-Source Index</h2>
-            <p style="font-size: 0.95rem; color: var(--text-secondary); max-width: 600px; margin: 0;">
-              Browse all 16 production tools, AI models, and creative utilities engineered across Hukam Labs.
-            </p>
+        <div class="founder-card">
+          <div class="founder-card__copy">
+            <span class="chip">Founder · Hukam Labs</span>
+            <h2>Waleed Ahmad ("Hukam")</h2>
+            <p>Independent software engineer and product builder creating practical desktop tools, local AI utilities, and automation software out of Pakistan. Every tool in this lab started from a real workflow bottleneck.</p>
           </div>
-
-          <div style="display: flex; align-items: center; gap: 12px; flex-wrap: wrap;">
-            <div class="catalog-filters-row">
-              <button class="catalog-filter-btn active" data-filter="all">All Projects (16)</button>
-              <button class="catalog-filter-btn" data-filter="ai">AI &amp; Media (7)</button>
-              <button class="catalog-filter-btn" data-filter="developer">Developer &amp; Automation (4)</button>
-              <button class="catalog-filter-btn" data-filter="creative">Creative Utilities (5)</button>
-            </div>
-
-            <div class="catalog-search-box">
-              <svg class="catalog-search-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <circle cx="11" cy="11" r="8"></circle>
-                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-              </svg>
-              <input type="text" id="catalog-search" class="catalog-search-input" placeholder="Search by name, stack, or problem..." aria-label="Search repositories">
-            </div>
-          </div>
-        </div>
-
-        <!-- Dynamic Grid Populated by main.js -->
-        <div class="projects-masonry-grid" id="projects-masonry-grid"></div>
-      </div>
-    </section>
-
-    <!-- 6. "INSIDE THE LAB" LIFECYCLE & TIMELINE -->
-    <section class="inside-lab-section" id="the-lab">
-      <div class="container">
-        <div class="lab-story-grid">
-          <div>
-            <span class="badge-tag" style="margin-bottom: 8px;">Inside the Lab</span>
-            <h2 class="lab-story-heading">Independent Software Craft</h2>
-            <p class="lab-story-desc">
-              Hukam Labs is an independent technology workshop where Waleed Ahmad ("Hukam") experiments with local AI inference, desktop toolchains, and browser automation to build practical tools that solve real bottlenecks.
-            </p>
-            <p style="font-size: 0.95rem; line-height: 1.6; color: var(--text-secondary);">
-              Rather than building speculative commercial SaaS applications with forced subscriptions, the lab focuses on standalone, executable software that creators and engineers can run locally on their own machines without external surveillance or cloud friction.
-            </p>
-          </div>
-
-          <div style="background: #ffffff; border: 1px solid var(--border-subtle); border-radius: var(--radius-md); padding: 32px; box-shadow: var(--shadow-xs);">
-            <h3 style="font-size: 1.15rem; font-weight: 700; color: var(--text-pure); margin-bottom: 12px;">Origin in Daily Bottlenecks</h3>
-            <p style="font-size: 0.92rem; line-height: 1.65; color: var(--text-secondary); margin-bottom: 14px;">
-              Every utility here was born out of an actual production frustration: removing backgrounds from hundreds of graphics without recurring API fees, running super-resolution without NVIDIA CUDA driver conflicts, or repairing malformed image files for Adobe Illustrator.
-            </p>
-            <p style="font-size: 0.92rem; line-height: 1.65; color: var(--text-secondary); margin-bottom: 0;">
-              When a tool proves effective in production, it is cleaned, documented, licensed under MIT or GPL, and published openly for the developer and creator community.
-            </p>
-          </div>
-        </div>
-
-        <!-- Evolution Pipeline Strip -->
-        <div class="pipeline-strip">
-          <div class="pipeline-node">
-            <span class="node-step-tag">01 // CONCEPT</span>
-            <h4 class="node-title">Production Constraint</h4>
-            <p class="node-desc">Identified during daily design, automation, or creative development workflows.</p>
-          </div>
-
-          <div class="pipeline-node">
-            <span class="node-step-tag">02 // PROTOTYPE</span>
-            <h4 class="node-title">Local Experimentation</h4>
-            <p class="node-desc">Rapid iteration testing local Vulkan kernels, browser DOM hooks, or WebGPU shaders.</p>
-          </div>
-
-          <div class="pipeline-node">
-            <span class="node-step-tag">03 // ACTIVE</span>
-            <h4 class="node-title">Production Hardening</h4>
-            <p class="node-desc">Built into self-contained desktop apps, Chrome MV3 extensions, or CLI pipelines.</p>
-          </div>
-
-          <div class="pipeline-node">
-            <span class="node-step-tag">04 // COMPLETE</span>
-            <h4 class="node-title">Open Publication</h4>
-            <p class="node-desc">Published openly under MIT or GPL with full documentation and zero telemetry.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 7. "BUILT TO BE USED" OPEN SOURCE EXPLORER -->
-    <section class="open-source-section" id="philosophy">
-      <div class="container">
-        <div class="os-statement-block">
-          <span class="badge-tag" style="margin-bottom: 8px;">Built to Be Used</span>
-          <h2 class="os-statement-heading">Core Engineering Principles</h2>
-          <p class="os-statement-sub">
-            Useful software should be accessible. We believe practical engineering speaks through executable code, transparent repositories, and measurable workflow speedups.
-          </p>
-        </div>
-
-        <div class="hero-stats-strip" style="max-width: 100%; margin-bottom: 48px;">
-          <div class="stat-chip">
-            <span class="stat-chip-val" style="font-size: 1rem; color: var(--accent-brand);">01 // LOCAL FIRST</span>
-            <p style="font-size: 0.85rem; color: var(--text-secondary); line-height: 1.5; margin-top: 6px; margin-bottom: 0;">
-              Tools execute directly on your CPU, GPU, or browser runtime. Prompts and media never touch remote servers.
-            </p>
-          </div>
-
-          <div class="stat-chip">
-            <span class="stat-chip-val" style="font-size: 1rem; color: var(--accent-emerald);">02 // ACCESSIBLE</span>
-            <p style="font-size: 0.85rem; color: var(--text-secondary); line-height: 1.5; margin-top: 6px; margin-bottom: 0;">
-              No subscription paywalls, artificial compute tokens, credit expiration, or registration gates.
-            </p>
-          </div>
-
-          <div class="stat-chip">
-            <span class="stat-chip-val" style="font-size: 1rem; color: var(--accent-amber);">03 // TRANSPARENT</span>
-            <p style="font-size: 0.85rem; color: var(--text-secondary); line-height: 1.5; margin-top: 6px; margin-bottom: 0;">
-              Code is published under permissive MIT or GPL licenses. Anyone can inspect, audit, or fork freely.
-            </p>
-          </div>
-
-          <div class="stat-chip">
-            <span class="stat-chip-val" style="font-size: 1rem; color: var(--accent-violet);">04 // INDEPENDENT</span>
-            <p style="font-size: 0.85rem; color: var(--text-secondary); line-height: 1.5; margin-top: 6px; margin-bottom: 0;">
-              Maintained independently without venture capital pressures or artificial marketing hype distorting UX.
-            </p>
-          </div>
-        </div>
-
-        <!-- Open Source Repository Inspector -->
-        <div class="repo-inspector-box">
-          <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 16px;">
-            <span style="font-size: 0.85rem; font-weight: 700; color: var(--text-pure); font-family: var(--font-mono); text-transform: uppercase;">Repository Inspector</span>
-            <span class="badge-tag">Direct GitHub Mirror</span>
-          </div>
-
-          <!-- Switchable Tabs List -->
-          <div class="repo-tabs-list" id="repo-tabs-list"></div>
-
-          <!-- Interactive Details Display -->
-          <div id="repo-inspector-display"></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 8. FOUNDER PROFILE & FINAL CTA -->
-    <section class="founder-cta-section" id="founder">
-      <div class="container">
-        <div class="founder-card-light">
-          <div class="founder-info-left">
-            <div class="badge-tag" style="margin-bottom: 8px;">Engineering Lead</div>
-            <h3 class="founder-name-title">Waleed Ahmad</h3>
-            <div class="founder-role-sub">"Hukam" &middot; Independent Developer &amp; AI Specialist &middot; PSEB Registered Freelancer</div>
-            
-            <p class="founder-bio-text">
-              Waleed Ahmad is an independent software developer, AI pipeline specialist, and PSEB registered freelancer based in Pakistan. He architects desktop utilities, Vulkan GPU pipelines, and browser automation systems.
-            </p>
-            <p class="founder-bio-text">
-              His personal commercial portfolio (<a href="https://likehukam.com" target="_blank" rel="noopener noreferrer" style="color: var(--accent-brand); font-weight: 600;">likehukam.com</a>) showcases client engagements and technology advisory work, while Hukam Labs represents his independent open-source research and freely accessible software contributions.
-            </p>
-
-            <div class="founder-links-pills">
-              <a href="https://github.com/hellohukam" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" style="font-size: 0.82rem; padding: 6px 14px;">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
-                <span>GitHub Profile</span>
-              </a>
-              <a href="https://likehukam.com" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" style="font-size: 0.82rem; padding: 6px 14px;">
-                <span>likehukam.com ↗</span>
-              </a>
-              <a href="mailto:hello@theRedLikeHukum.com" class="btn btn-secondary" style="font-size: 0.82rem; padding: 6px 14px;">
-                <span>hello@theRedLikeHukum.com</span>
-              </a>
-            </div>
-          </div>
-
-          <div style="font-family: var(--font-mono); font-size: 0.76rem; color: var(--text-muted); background: var(--bg-surface-subtle); padding: 20px; border: 1px solid var(--border-medium); border-radius: var(--radius-sm); min-width: 220px;">
-            <div style="color: var(--text-pure); margin-bottom: 8px; font-weight: 700; text-transform: uppercase;">LAB PROFILE</div>
-            <div style="margin-bottom: 4px;">Handle: @hellohukam</div>
-            <div style="margin-bottom: 4px;">Status: PSEB Registered</div>
-            <div style="margin-bottom: 4px;">Studio: Hukam Labs</div>
-            <div>Inquiries: Email directly</div>
-          </div>
-        </div>
-
-        <div class="final-cta-block">
-          <h2 class="final-cta-title">Useful software. Open by default.</h2>
-          <p class="final-cta-sub">
-            All 16 projects are open-source and freely accessible under permissive licenses on GitHub.
-          </p>
-          <div style="display: flex; align-items: center; justify-content: center; gap: 12px; flex-wrap: wrap;">
-            <a href="https://github.com/hellohukam" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
-              <span>Explore GitHub Repositories</span>
-            </a>
-            <a href="/llms.txt" class="btn btn-secondary font-mono" style="font-size: 0.85rem;">
-              <span>Read /llms.txt Specification</span>
-            </a>
+          <div class="founder-card__actions">
+            <a href="https://likehukam.com/" target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--sm">Founder Portfolio ↗</a>
+            <a href="https://github.com/hellohukam" target="_blank" rel="noopener noreferrer" class="btn btn--secondary btn--sm">GitHub Profile</a>
+            <a href="mailto:hello@theRedLikeHukum.com" class="btn btn--secondary btn--sm">Contact</a>
           </div>
         </div>
       </div>
     </section>
   </main>
 
-  <!-- 9. FOOTER -->
-  <footer class="site-footer">
+  <!-- Crisp Light Footer with Matching Bespoke Logo Lockup -->
+  <footer class="footer">
     <div class="container">
-      <div class="footer-columns-grid">
-        <div class="footer-brand-bio">
-          <div class="lab-wordmark">
-            <div class="lab-glyph">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
-                <line x1="12" y1="2" x2="12" y2="22"></line>
-                <line x1="2" y1="12" x2="22" y2="12"></line>
-                <circle cx="12" cy="12" r="3"></circle>
-              </svg>
-            </div>
-            <div class="lab-title-text">
-              <strong>Hukam Labs</strong>
-              <span>OSS</span>
-            </div>
+      <div class="footer__top">
+        <div class="footer__brand">
+          <a href="/" class="brand-lockup" aria-label="Hukam Labs Home">
+            <svg class="brand-mark" width="34" height="34" viewBox="0 0 128 128" fill="none" aria-hidden="true">
+              <rect width="128" height="128" rx="32" fill="#111318"/>
+              <rect x="30" y="30" width="16" height="68" rx="8" fill="#FFFFFF"/>
+              <rect x="82" y="30" width="16" height="68" rx="8" fill="#FFFFFF"/>
+              <rect x="46" y="56" width="36" height="16" rx="8" fill="#10B981"/>
+              <circle cx="64" cy="36" r="7" fill="#34D399"/>
+            </svg>
+            <span class="brand-wordmark">
+              <span class="brand-wordmark__main">Hukam</span>
+              <span class="brand-wordmark__tag">LABS</span>
+            </span>
+          </a>
+          <p class="footer__desc">Independent open-source software lab building practical AI, desktop, and creative tools. Local execution first, zero telemetry.</p>
+        </div>
+
+        <div class="footer__cols">
+          <div class="footer__col">
+            <h4>Flagship Tools</h4>
+            <a href="https://ytmp3.likehukam.com/" target="_blank" rel="noopener noreferrer">Hukam MP3 (ytmp3.likehukam.com)</a>
+            <a href="/projects/hukam-ai-upscaler/">Hukam AI Upscaler Pro</a>
+            <a href="/projects/hukam-flow/">Hukam Flow</a>
+            <a href="/projects/svg-magic-cleaner/">SVG Magic Cleaner</a>
           </div>
-          <p>
-            An independent open-source technology lab building practical AI, creative, developer, and automation tools. Useful software should be accessible.
-          </p>
-          <div style="margin-top: 14px; font-size: 0.82rem; color: var(--text-muted);">
-            Inquiries: <a href="mailto:hello@theRedLikeHukum.com" style="color: var(--accent-brand); font-weight: 500;">hello@theRedLikeHukum.com</a>
+          <div class="footer__col">
+            <h4>Links</h4>
+            <a href="https://github.com/hellohukam" target="_blank" rel="noopener noreferrer">GitHub Organization</a>
+            <a href="https://github.com/hellohukam/hukam-labs" target="_blank" rel="noopener noreferrer">Website Source</a>
+            <a href="https://likehukam.com/" target="_blank" rel="noopener noreferrer">Founder Portfolio</a>
           </div>
-        </div>
-
-        <div>
-          <h4 class="footer-col-header">Flagship Tools</h4>
-          <ul class="footer-nav-list">
-            <li><a href="/projects/hukam-flow/">Hukam Flow</a></li>
-            <li><a href="/projects/hukam-ai-upscaler/">Hukam AI Upscaler Pro</a></li>
-            <li><a href="/projects/svg-magic-cleaner/">SVG Magic Cleaner</a></li>
-            <li><a href="/projects/ai-image-forensic-repair/">AI Forensic Repair</a></li>
-            <li><a href="/projects/vector-craft-studio/">Vector Craft Studio</a></li>
-          </ul>
-        </div>
-
-        <div>
-          <h4 class="footer-col-header">Core Systems</h4>
-          <ul class="footer-nav-list">
-            <li><a href="/projects/birefnet-bg-remover/">BiRefNet BG Remover</a></li>
-            <li><a href="/projects/ai-prompt-exif-extractor/">Prompt EXIF Extractor</a></li>
-            <li><a href="/projects/batch-svg-sanitizer/">Batch SVG Sanitizer</a></li>
-            <li><a href="https://github.com/hellohukam/image-color-palette-extractor" target="_blank" rel="noopener noreferrer">Palette Extractor Pro</a></li>
-            <li><a href="https://github.com/hellohukam/hukam-automation-tools" target="_blank" rel="noopener noreferrer">Automation Tools</a></li>
-          </ul>
-        </div>
-
-        <div>
-          <h4 class="footer-col-header">Machine &amp; Legal</h4>
-          <ul class="footer-nav-list">
-            <li><a href="/llms.txt" class="font-mono">/llms.txt</a></li>
-            <li><a href="/sitemap.xml" class="font-mono">/sitemap.xml</a></li>
-            <li><a href="/robots.txt" class="font-mono">/robots.txt</a></li>
-            <li><a href="https://github.com/hellohukam/hukam-labs" target="_blank" rel="noopener noreferrer">Website Source</a></li>
-            <li><a href="https://likehukam.com" target="_blank" rel="noopener noreferrer">Founder Portfolio</a></li>
-          </ul>
         </div>
       </div>
 
-      <div class="footer-bottom-bar">
-        <div>
-          &copy; 2026 Hukam Labs &middot; Founded by Waleed Ahmad ("Hukam"). All repositories licensed under MIT / GPL.
-        </div>
-        <div>
-          No telemetry &middot; No paywalls &middot; Local execution first
-        </div>
+      <div class="footer__bottom">
+        <span>© 2026 Hukam Labs · Founded by Waleed Ahmad ("Hukam") · MIT &amp; GPL Licensed</span>
+        <span class="mono-meta">labs.likehukam.com</span>
       </div>
     </div>
   </footer>
 
-  <script type="module" src="/src/main.js"></script>
+  <script type="module" src="/src/home.js"></script>
 </body>
 </html>
