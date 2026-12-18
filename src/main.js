@@ -554,6 +554,23 @@ function initProjectCatalog() {
             ${techChips}
           </div>
 
+          ${(p.directExeUrl || p.setupUrl) ? `
+            <div style="display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px;">
+              ${p.directExeUrl ? `
+                <a href="${p.directExeUrl}" download class="btn btn-primary" style="font-size: 0.78rem; padding: 6px 12px; display: inline-flex; align-items: center; gap: 6px;">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+                  <span>Download .exe</span>
+                </a>
+              ` : ''}
+              ${p.setupUrl ? `
+                <a href="${p.setupUrl}" download class="btn btn-secondary" style="font-size: 0.78rem; padding: 6px 12px; display: inline-flex; align-items: center; gap: 6px;">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+                  <span>Download Setup</span>
+                </a>
+              ` : ''}
+            </div>
+          ` : ''}
+
           <div class="card-bottom-bar">
             <a href="${p.projectRoute}" class="card-link-btn">
               <span>Explore Architecture</span>

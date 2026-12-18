@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hukam YT MP3 Downloader Pro — Resilient YouTube to MP3 Desktop App · Hukam Labs</title>
+
+  <meta name="description" content="Hukam YT MP3 Downloader Pro v2.0.0 is a standalone Windows x64 desktop app powered by yt-dlp with automatic PC/Web, Android VR/TV, iOS/Safari, and Android fallback, bulk .txt import, and custom cookies support.">
+  <link rel="canonical" href="https://labs.likehukam.com/projects/yt-audio-extractor-gui/">
+  <link rel="alternate" type="text/markdown" href="/projects/yt-audio-extractor-gui.md" title="LLM Markdown Representation">
+
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://labs.likehukam.com/projects/yt-audio-extractor-gui/">
+  <meta property="og:title" content="Hukam YT MP3 Downloader Pro v2.0.0 · Hukam Labs">
+  <meta property="og:description" content="Resilient Windows desktop MP3 downloader with automatic multi-client fallback, bulk .txt links, custom cookies editor, and direct .exe / Setup downloads.">
+
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="stylesheet" href="/src/styles/design-system.css">
+  <link rel="stylesheet" href="/src/styles/editorial.css">
+  <link rel="stylesheet" href="/src/styles/project-page.css">
+  <link rel="stylesheet" href="/src/styles/responsive.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Hukam YT MP3 Downloader Pro",
+        "applicationCategory": "MultimediaApplication",
+        "operatingSystem": "Windows 10, Windows 11 (64-bit)",
+        "softwareVersion": "2.0.0",
+        "license": "https://opensource.org/licenses/MIT",
+        "url": "https://labs.likehukam.com/projects/yt-audio-extractor-gui/",
+        "downloadUrl": "https://github.com/hellohukam/yt-audio-extractor-gui/releases/download/v2.0.0/HukamYTMP3Downloader.exe",
+        "author": {
+          "@type": "Person",
+          "name": "Waleed Ahmad",
+          "url": "https://likehukam.com"
+        },
+        "description": "Resilient Windows desktop application powered by yt-dlp for downloading single or bulk YouTube links as high-bitrate MP3 files with multi-client fallback and custom cookies."
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <div class="technical-grid-bg"></div>
+
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="/" class="lab-wordmark">
+        <div class="lab-glyph">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <line x1="12" y1="2" x2="12" y2="22"></line>
+            <line x1="2" y1="12" x2="22" y2="12"></line>
+            <circle cx="12" cy="12" r="3"></circle>
+          </svg>
+        </div>
+        <div class="lab-title-text">
+          <strong>Hukam Labs</strong>
+          <span>/ Projects</span>
+        </div>
+      </a>
+
+      <nav>
+        <ul class="nav-links" id="nav-links">
+          <li><a href="/" class="nav-item-link">Overview</a></li>
+          <li><a href="/#projects" class="nav-item-link">All Projects</a></li>
+          <li><a href="/#lab" class="nav-item-link">The Lab</a></li>
+          <li><a href="/#philosophy" class="nav-item-link">Philosophy</a></li>
+          <li><a href="/llms.txt" class="nav-item-link font-mono" style="font-size: 0.8rem; color: var(--color-brand);">llms.txt</a></li>
+          <li class="mobile-actions">
+            <a href="https://github.com/hellohukam/yt-audio-extractor-gui" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+              GitHub Repository
+            </a>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="https://github.com/hellohukam/yt-audio-extractor-gui" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" style="font-size: 0.82rem; padding: 6px 14px;">
+          <span>Repository</span>
+        </a>
+        <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle Navigation">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <article class="project-page-header">
+      <div class="container">
+        <div class="breadcrumbs">
+          <a href="/">Hukam Labs</a>
+          <span class="breadcrumb-separator">/</span>
+          <a href="/#projects">Projects</a>
+          <span class="breadcrumb-separator">/</span>
+          <span style="color: var(--text-pure);">Hukam YT MP3 Downloader Pro</span>
+        </div>
+
+        <div class="project-title-area">
+          <div>
+            <h1 class="project-page-title">Hukam YT MP3 Downloader Pro</h1>
+            <p class="project-lead">
+              A resilient, zero-hassle Windows desktop application powered by <code>yt-dlp</code> and FFmpeg for downloading single or bulk YouTube links as high-bitrate MP3 files — featuring automatic multi-client fallback (PC/Web → Android VR/TV → iOS/Safari → Android/MWeb), custom cookies editor, bulk <code>.txt</code> import, and flexible pre- or post-download save workflows.
+            </p>
+          </div>
+        </div>
+
+        <div class="project-meta-badges">
+          <span class="badge-tag" style="background: rgba(16, 185, 129, 0.12); border-color: rgba(16, 185, 129, 0.3); color: #34d399;">Windows x64 Desktop App</span>
+          <span class="status-indicator active">Active &middot; v2.0.0</span>
+          <span class="badge-tag">Engine: yt-dlp + FFmpeg</span>
+          <span class="badge-tag">License: MIT</span>
+          <span class="badge-tag">Auto-Fallback &middot; Zero Telemetry</span>
+        </div>
+
+        <div class="project-quick-actions" style="flex-wrap: wrap;">
+          <a href="https://github.com/hellohukam/yt-audio-extractor-gui/releases/download/v2.0.0/HukamYTMP3Downloader.exe" download class="btn btn-primary">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+              <polyline points="7 10 12 15 17 10"></polyline>
+              <line x1="12" y1="15" x2="12" y2="3"></line>
+            </svg>
+            <span>Download Portable .exe (~33 MB)</span>
+          </a>
+          <a href="https://github.com/hellohukam/yt-audio-extractor-gui/releases/download/v2.0.0/HukamYTMP3Downloader-Setup-v2.0.0.exe" download class="btn btn-secondary" style="border-color: rgba(16, 185, 129, 0.45); color: #34d399;">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+              <polyline points="7 10 12 15 17 10"></polyline>
+              <line x1="12" y1="15" x2="12" y2="3"></line>
+            </svg>
+            <span>Download Windows Setup v2.0.0 (~43 MB)</span>
+          </a>
+          <a href="https://github.com/hellohukam/yt-audio-extractor-gui" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+            <span>GitHub Repository</span>
+          </a>
+          <a href="/projects/yt-audio-extractor-gui.md" target="_blank" class="btn btn-ghost font-mono" style="font-size: 0.8rem;">
+            <span>Raw Markdown (LLM) ↗</span>
+          </a>
+        </div>
+
+        <div class="install-command-box">
+          <div class="install-command-text">git clone https://github.com/hellohukam/yt-audio-extractor-gui.git &amp;&amp; pip install -r requirements.txt &amp;&amp; python src/main.py</div>
+          <button class="copy-cmd-btn" data-copy-text="git clone https://github.com/hellohukam/yt-audio-extractor-gui.git && pip install -r requirements.txt && python src/main.py">
+            <span>Copy Command</span>
+          </button>
+        </div>
+      </div>
+    </article>
+
+    <section class="container project-content-grid">
+      <div class="project-main-body">
+        <h2>Overview</h2>
+        <p>
+          <strong>Hukam YT MP3 Downloader Pro v2.0.0</strong> replaces ad-heavy web converters and fragile single-client wrappers with a clean, self-healing desktop application. Whether you are downloading one track or a bulk <code>.txt</code> list of 50 YouTube links, every URL is isolated and automatically retried across multiple YouTube client backends if the default PC/Web client encounters format or session errors.
+        </p>
+
+        <h2>Automatic Multi-Backend Fallback Chain</h2>
+        <ol>
+          <li><strong>PC / Web (Default):</strong> Standard desktop extraction with user-configured cookies (if enabled) and JS runtime support.</li>
+          <li><strong>Android VR / TV Embedded:</strong> High-reliability fallback that bypasses common web challenge and SABR restrictions.</li>
+          <li><strong>iOS / Web Safari:</strong> Mobile Apple client fallback for streams unavailable on standard desktop endpoints.</li>
+          <li><strong>Android / Mobile Web:</strong> Android backend fallback for resilient audio extraction.</li>
+          <li><strong>TV / Embedded (Relaxed):</strong> Final fallback with relaxed audio format selection so downloads complete reliably.</li>
+        </ol>
+
+        <h2>Key Capabilities</h2>
+        <ul>
+          <li><strong>Bulk <code>.txt</code> Import &amp; Export:</strong> Load a text file of YouTube links with automatic deduplication and invalid-line filtering, or paste links directly into the editor.</li>
+          <li><strong>Flexible Save Workflow:</strong> Choose a save folder beforehand, enable <em>"Ask where to save before starting"</em>, or enable <em>"Download first, then ask where to save all MP3s"</em> — plus one-click <strong>Save All MP3s To...</strong> and <strong>Save All as ZIP</strong> after any batch.</li>
+          <li><strong>Built-in Custom Cookies Manager:</strong> Paste raw Netscape cookies directly inside the app with format validation, browse a <code>cookies.txt</code> file, or read from Chrome/Edge/Firefox/Brave/Opera with automatic recovery if the browser cookie database is locked on Windows.</li>
+          <li><strong>Zero-Setup FFmpeg:</strong> Automatically detects local FFmpeg or downloads a portable static FFmpeg binary into <code>%LOCALAPPDATA%\HukamYTMP3\bin</code> on first run.</li>
+          <li><strong>High-Bitrate MP3 &amp; Metadata:</strong> Supports 320, 256, 192, and 128 kbps MP3 encoding with optional ID3 tags and cover art embedding.</li>
+        </ul>
+      </div>
+
+      <aside class="project-sidebar">
+        <div class="sidebar-card">
+          <h3>Direct Downloads</h3>
+          <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 12px;">
+            Windows 10 / 11 (64-bit) &middot; MIT License
+          </p>
+          <div style="display: flex; flex-direction: column; gap: 10px;">
+            <a href="https://github.com/hellohukam/yt-audio-extractor-gui/releases/download/v2.0.0/HukamYTMP3Downloader.exe" download class="btn btn-primary" style="justify-content: center;">
+              Download Portable .exe
+            </a>
+            <a href="https://github.com/hellohukam/yt-audio-extractor-gui/releases/download/v2.0.0/HukamYTMP3Downloader-Setup-v2.0.0.exe" download class="btn btn-secondary" style="justify-content: center;">
+              Download Setup Installer
+            </a>
+          </div>
+        </div>
+
+        <div class="sidebar-card">
+          <h3>Technical Stack</h3>
+          <div class="tech-tag-row">
+            <span class="tech-tag-chip">Python 3.12</span>
+            <span class="tech-tag-chip">yt-dlp</span>
+            <span class="tech-tag-chip">CustomTkinter</span>
+            <span class="tech-tag-chip">FFmpeg</span>
+            <span class="tech-tag-chip">Mutagen</span>
+            <span class="tech-tag-chip">PyInstaller</span>
+          </div>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
